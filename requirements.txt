@@ -1,0 +1,14 @@
+# Python libraries of the project (same versions as in the Data Analytics course where possible)
+jupyter
+pandas
+numpy
+requests
+shapely
+matplotlib
+seaborn
+scipy
+statsmodels
+scikit-learn
+folium
+sqlalchemy
+psycopg2-binary

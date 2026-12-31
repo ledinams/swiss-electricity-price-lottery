@@ -1,0 +1,19 @@
+# PostgreSQL database for notebook 03 (same credentials as in the course repository
+# https://github.com/mario-gellrich-zhaw/python_postgresql_pgadmin).
+# Start:  docker compose up -d        Stop:  docker compose down
+services:
+  db:
+    image: postgres:17
+    container_name: electricity_postgres
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: pgadmin
+      POSTGRES_PASSWORD: geheim
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+
+volumes:
+  db_data:
