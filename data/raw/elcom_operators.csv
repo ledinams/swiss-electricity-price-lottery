@@ -1,0 +1,760 @@
+operator,name,uid,locality,postal_code
+https://energy.ld.admin.ch/elcom/electricityprice/operator/486,Elektrizitätswerke des Kantons Zürich (EKZ),CHE-108.954.688,Zürich,8002.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/290,"Politische Gemeinde Benken ZH, Elektrizitätsversorgung",CHE-100.587.008,Benken ZH,8463.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/367,"Gemeinde Andelfingen, Stromversorgung",CHE-112.540.663,Andelfingen,8450.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/285,Elektrizitätsgenossenschaft Marthalen,CHE-103.298.345,Marthalen,8460.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/336,Gemeinde Rheinau,CHE-114.857.881,Rheinau,8462.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/587,"Politische Gemeinde Dietlikon, Gemeindewerke",CHE-113.528.647,Dietlikon,8305.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/634,Genossenschaft Licht- und Kraftwerke Glattfelden,CHE-106.948.866,Glattfelden,8192.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/621,Industrielle Betriebe Kloten AG,CHE-105.005.063,Kloten,8302.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/226,Elektrizitätsgenossenschaft Lufingen,CHE-103.299.480,Lufingen,8426.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/508,Energie Opfikon AG,CHE-109.691.468,Opfikon,8152.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/59,die werke versorgung wallisellen ag,CHE-109.350.300,Wallisellen,8304.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/655,Elektrizitätswerk Oberglatt,CHE-112.496.826,Oberglatt,8154.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/268,Elektrizitätsgenossenschaft Otelfingen,CHE-106.954.430,Otelfingen,8112.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/460,Elektrizitätswerk Rümlang Genossenschaft,CHE-106.954.795,Rümlang,8153.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/245,EGW Weiach Elektrizitätsgenossenschaft,CHE-100.664.442,Weiach,8187.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/258,Elektrizitätsgenossenschaft Bubikon,CHE-103.305.347,Bubikon,8608.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/592,Gemeindewerke Rüti (ZH),CHE-108.955.593,Rüti ZH,8630.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/424,Energie Gossau AG,CHE-115.584.036,Gossau ZH,8625.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/437,Energie Grüningen AG,CHE-432.239.470,Grüningen,8627.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/554,EW WALD AG,CHE-105.685.345,Wald,8636.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/595,Stadtwerke Wetzikon,CHE-108.953.341,Wetzikon ZH,8620.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/513,Werke am Zürichsee AG (Erlenbach),CHE-999.999.513,Küsnacht,8700.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/440,"Gemeinde Herrliberg, Elektrizitätsversorgung",CHE-112.847.618,Herrliberg,8704.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/444,Werke am Zürichsee AG (Küsnacht),CHE-999.999.444,Küsnacht,8700.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/626,"Gemeinde Männedorf, Energieversorung",CHE-116.176.409,Männedorf,8708.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/514,Infrastruktur Zürichsee AG,CHE-102.141.965,Meilen,8706.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/401,"Gemeinde Oetwil am See, Elektrizitätswerk",CHE-114.765.782,Oetwil am See,8618.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/593,"Energie und Wasser, Gemeindewerke Stäfa",CHE-108.953.335,Stäfa,8712.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/512,Energie Uetikon AG,CHE-109.397.974,Uetikon am See,8707.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/596,Werke am Zürichsee AG (Zollikon),CHE-999.999.596,Zollikon,8702.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/433,"Gemeinde Fehraltorf, Elektrizität",CHE-114.765.919,Fehraltorf,8320.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/591,Gemeindewerke Pfäffikon ZH,CHE-116.292.323,Pfäffikon ZH,8330.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/607,Glattwerk AG,CHE-102.714.559,Dübendorf,8600.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/432,"Politische Gemeinde Fällanden, Wasser, Abwasser, Strom",CHE-112.544.112,Fällanden,8117.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/518,ENERGIE USTER AG,CHE-103.486.473,Uster,8610.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/586,"Werke Wangen-Brüttisellen, Elektrizitätswerk",CHE-113.515.509,Brüttisellen,8306.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/789,Elektrizitätsgenossenschaft Rümikon EGR,CHE-103.310.288,Elsau,8352.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/457,Genossenschaft Elektrizitätswerk Räterschen EWR,CHE-103.310.236,Elsau,8352.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/459,Gemeinde Rickenbach,CHE-470.952.729,Rickenbach ZH,8545.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/735,Stadtwerk Winterthur,CHE-114.866.242,Winterthur,8406.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/565,Elektrizitätswerk der Stadt Zürich,CHE-108.954.978,Zürich,8050.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/516,EWA Energie Wasser Aarberg AG,CHE-115.986.601,Aarberg,3270.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/361,"Gemeinde Bargen BE, Elektrizitätsversorgung",CHE-108.964.103,Bargen BE,3282.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/509,Energie Seeland AG,CHE-103.969.748,Lyss,3250.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/36,BKW Energie AG,CHE-103.258.498,Bern,3013.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/132,"Genossenschaft Elektra, Jegenstorf",CHE-102.426.304,Jegenstorf,3303.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/603,Genossenschaft Elektra Rapperswil,CHE-101.883.461,Rapperswil BE,3255.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/346,"Einwohnergemeinde Seedorf, Elektrizitätsversorgung",CHE-112.563.351,Seedorf BE,3267.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/248,"Einwohnergemeinde Aarwangen, Elektrizitätsversorgung",CHE-114.764.877,Aarwangen,4912.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/640,onyx Energie AG,CHE-101.075.946,Langenthal,4900.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/622,IB Langenthal AG,CHE-108.953.370,Langenthal,4900.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/322,"Gemeindebetriebe Lotzwil, Elektrizitätsversorgung",CHE-112.543.147,Lotzwil,4932.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/324,"Einwohnergemeinde Madiswil, Elektrizitätsversorgung",CHE-112.570.983,Madiswil,4934.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/772,"Einwohnergemeinde Melchnau, Elektrizitätsversorgung",CHE-112.550.466,Melchnau,4917.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/576,"Einwohnergemeinde Roggwil, Elektrizitätswerk",CHE-112.558.025,Roggwil BE,4914.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/820,Genossenschaft Elektra Rohrbachgraben in Liquidation,CHE-101.493.976,Rohrbachgraben,4938.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/357,"Einwohnergemeinde Ursenbach, Elektrizitätsversorgung",CHE-108.962.096,Ursenbach,4937.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/580,Werkbetriebe Wynau (WBW),CHE-114.571.060,Wynau,4923.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/519,Energie Wasser Bern,CHE-109.954.395,Bern,3011.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/510,Energie Service Biel/Bienne (ESB),CHE-112.788.105,Biel/Bienne,2504.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/108,"Einwohnergemeinde Arch, Elektrizitätsversorgung",CHE-112.557.267,Arch,3296.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/78,"Einwohnergemeinde Büetigen, Elektroversorgung",CHE-112.795.157,Büetigen,3263.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/526,Energieversorgung Büren AG,CHE-105.099.561,Büren an der Aare,3294.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/362,"Einwohnergemeinde Diessbach bei Büren, Elektrizitätsversorgung",CHE-106.265.046,Diessbach b. Büren,3264.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/79,"Einwohnergemeinde Lengnau, Finanzverwaltung, Elektrizität-, Wasser-, Abwasser-, Abfallentsorgung",CHE-115.249.709,Lengnau b.Biel,2543.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/319,Einwohnergemeinde Leuzigen,CHE-114.893.173,Leuzigen,3297.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/664,Regio Energie Solothurn,CHE-108.954.760,Solothurn,4500.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/172,"Gemeinde Oberwil bei Büren, Energieversorgung",CHE-112.793.891,Oberwil b.Büren,3298.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/530,"Einwohnergemeinde Pieterlen, Stromverkauf",CHE-114.916.644,Pieterlen,2542.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/82,"Einwohnergemeinde, Rüti bei Büren, Stromversorgung",CHE-112.558.580,Rüti b. Büren,3295.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/813,GEBNET AG,CHE-114.961.656,Aetigkofen,4583.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/636,Localnet AG,CHE-105.705.864,Burgdorf,3400.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/184,Elektra Schwanden i.E. Genossenschaft,CHE-102.302.961,Schwanden im Emmental,3433.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/504,EnerCom Kirchberg AG,CHE-109.287.239,Kirchberg BE,3422.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/601,Genossenschaft Elektra Koppigen-Willadingen,CHE-107.154.521,Koppigen,3425.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/515,Energie- und Wasserversorgung Oberburg,CHE-110.349.410,Oberburg,3414.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/716,Société des Forces Électriques de La Goule SA,CHE-105.935.186,St-Imier,2610.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/705,Commune de Saint-Imier,CHE-114.925.241,St-Imier,2610.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/707,"Commune de Tramelan, électricité",CHE-116.263.020,Tramelan,2720.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/517,"Einwohnergemeinde Ins, Elektrizitätsversorgung",CHE-112.571.600,Ins,3232.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/347,"Einwohnergemeinde Siselen, Elektrizitätsversorgung",CHE-112.577.258,Siselen BE,2577.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/80,Energie Münchenbuchsee AG,CHE-145.457.218,Münchenbuchsee,3053.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/4,AEK Energie AG,CHE-105.967.051,Solothurn,4500.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/632,Licht- und Wasserwerk Adelboden AG,CHE-108.094.726,Adelboden,3715.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/635,Licht- und Wasserwerk AG Kandersteg,CHE-107.189.904,Kandersteg,3718.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/77,"Einwohnergemeinde Brienz, Elektrizitätsversorgung",CHE-114.830.988,Brienz BE,3855.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/597,"Gemeinde Brienzwiler, Elekrizität",CHE-108.961.004,Brienzwiler,3856.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/627,Jungfraubahn AG,CHE-101.404.866,Interlaken,3800.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/436,Elektrizitätswerk Grindelwald AG,CHE-107.191.232,Grindelwald,3818.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/563,EWR Energie AG,CHE-105.842.107,Reichenbach bei Meiringen,3880.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/620,Industrielle Betriebe Interlaken (IBI) AG,CHE-108.954.754,Interlaken,3800.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/560,EWL Genossenschaft,CHE-105.935.594,Lauterbrunnen,3822.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/578,"Einwohnergemeinde Wilderswil, Elektrizitätsversorgung",CHE-112.577.057,Wilderswil,3812.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/105,ELEKTRA ENERGIE Genossenschaft,CHE-107.208.097,Linden,3673.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/109,Arni Energie AG,CHE-269.783.672,Arni,3508.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/75,"Einwohnergemeinde Biglen, Stromversorgung",CHE-112.614.511,Biglen,3507.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/312,Energie Grosshöchstetten AG,CHE-136.210.765,Grosshöchstetten,3506.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/625,InfraWerkeMünsingen (IWM),CHE-109.834.319,Münsingen,3110.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/633,Licht- und Kraftgenossenschaft Richigen,CHE-102.118.392,Richigen,3078.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/303,"Gemeinde Wichtrach, Elektrizitätsversorgung",CHE-113.835.345,Wichtrach,3114.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/609,Groupe E SA,CHE-108.954.582,Granges-Paccot,1763.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/702,Municipalité de La Neuveville,CHE-108.962.676,La Neuveville,2520.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/706,"Commune de Nods, Electricité",CHE-115.257.904,Nods,2518.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/524,"Einwohnergemeinde Aegerten, Elektroversorgung",CHE-112.563.598,Aegerten,2558.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/74,"Einwohnergemeinde Bellmund, Elektrizitätsversorgung",CHE-112.558.249,Bellmund,2564.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/292,"Einwohnergemeinde Brügg, Elektrizitätsversorgung",CHE-114.765.836,Brügg,2555.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/734,"Einwohnergemeinde Nidau, Elektrizitätsversorgung",CHE-113.518.198,Nidau,2560.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/250,"Einwohnergemeinde Port, Elektrizitätversorgung",CHE-113.524.661,Port,2562.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/577,"Einwohnergemeinde Safnern, Elektroversorgung",CHE-112.588.687,Safnern,2553.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/282,"Elektrizitätsgenossenschaft Zwischenflüh u. Umgebung, Diemtigtal",CHE-102.281.394,Zwischenflüh,3756.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/274,"Elektrizitätsgenossenschaft Schwenden, Diemtigtal",CHE-102.287.103,Schwenden,3757.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/259,Elektrizitäts-Genossenschaft Diemtigen,CHE-100.584.435,Schwenden,3757.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/267,Elektrizitäts-Genossenschaft (EGO) Oberwil i.S.,CHE-103.404.707,Oberwil im Simmental,3765.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/7,Alpen Energie Dorfgemeinde Meiringen,CHE-100.303.375,Meiringen,3860.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/349,Elektrizitätsversorgung Ried-St. Stephan AG,CHE-140.621.060,St. Stephan,3772.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/260,Elektrizitätsgenossenschaft Gsteig,CHE-103.413.304,Gsteig b. Gstaad,3785.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/525,Energie Belp AG,CHE-110.206.006,Belp,3123.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/338,Energie Versorgung Riggisberg (EVR) AG,CHE-414.229.031,Riggisberg,3132.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/351,Fritz Stettler AG,CHE-107.242.036,Eggiwil,3537.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/129,Elektra Emmenmatt Genossenschaft,CHE-100.271.628,Emmenmatt,3543.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/284,Elektrizitätsgenossenschaft Schüpbach,CHE-102.373.145,Schüpbach,3535.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/264,Elektrizitätsgenossenschaft Moosegg in Liquidation,CHE-102.456.943,Emmenmatt,3543.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/180,Elektra Rüderswil Genossenschaft,CHE-100.576.536,Rüderswil,3437.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/273,Elektrizitätsgenossenschaft Schangnau,CHE-102.451.621,Schangnau,6197.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/76,Energieversorgung Blumenstein AG (EVB),CHE-173.103.122,Blumenstein,3638.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/122,"Genossenschaft ""Elektra"" Buchen-Teuffenthal (EBT)",CHE-101.949.410,Teuffenthal b. Thun,3623.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/252,Energie Oberhofen AG,CHE-299.323.312,Oberhofen am Thunersee,3653.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/638,NetZulg AG,CHE-108.955.771,Steffisburg,3613.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/511,Energie Thun AG,CHE-102.720.608,Thun,3600.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/297,"Gemeinde Eriswil, Elektrizitätsversorgung",CHE-112.843.365,Eriswil,4952.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/619,Industrielle Betriebe Huttwil AG,CHE-109.809.190,Huttwil,4950.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/507,Energie AG Sumiswald,CHE-102.720.123,Grünen,3455.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/559,EWK Herzogenbuchsee AG,CHE-105.334.294,Herzogenbuchsee,3360.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/329,"Einwohnergemeinde Niederbipp, Elektrizitätsversorgung",CHE-114.764.110,Niederbipp,4704.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/185,Elektra Seeberg-Grasswil-Riedtwil Genossenschaft,CHE-102.450.283,Grasswil,3365.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/37,CKW AG,CHE-105.941.235,Luzern,6015.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/788,WWZ Energie AG,CHE-109.070.390,Zug,6301.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/787,WWZ Hochdorf AG,CHE-106.848.360,Hochdorf,6280.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/466,EWS AG,CHE-105.925.851,Ibach,6438.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/561,ewl Kabelnetz AG,CHE-105.698.649,Luzern,6002.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/738,Steiner Energie AG,CHE-105.942.401,Malters,6102.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/144,Elektra Hergiswil-Dorf Genossenschaft,CHE-102.421.057,Hergiswil b. Willisau,6133.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/175,Elektra Opfersei Genossenschaft,CHE-100.380.594,Hergiswil b. Willisau,6133.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/156,Elektra Luthern Genossenschaft,CHE-102.425.799,Luthern,6156.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/192,ELEKTRA UFHUSEN Genossenschaft,CHE-106.628.060,Ufhusen,6153.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/366,energieUri AG,CHE-105.966.488,Altdorf UR,6460.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/477,Elektrizitätswerk Ursern,CHE-108.956.291,Andermatt,6490.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/588,Gemeindewerke Erstfeld,CHE-106.373.084,Erstfeld,6472.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/382,Elektrizitätswerk Göschenen,CHE-108.960.192,Göschenen,6487.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/838,"EKZ Einsiedeln AG, Dietikon",CHE-304.858.957,Zürich,8022.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/547,EW Höfe AG,CHE-105.979.568,Freienbach,8807.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/464,Elektrizitätswerk Schindellegi,CHE-112.557.623,Feusisberg,8835.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/286,Elektrizitätsversorgung Altendorf AG,CHE-107.265.333,Altendorf,8852.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/242,"Gemeinde Galgenen, Elektrizitätsversorgung",CHE-114.770.636,Galgenen,8854.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/315,Elektrizitätsversorgung Innerthal,CHE-115.436.281,Innerthal,8858.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/549,EW Lachen AG,CHE-108.953.387,Lachen SZ,8853.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/458,Elektrizitätswerk Reichenburg,CHE-108.963.049,Reichenburg,8864.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/345,"Gemeinde Schübelbach, Elektroversorgung",CHE-113.518.488,Schübelbach,8862.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/474,"Gemeinde Tuggen, Elektrizitätswerk",CHE-108.961.642,Tuggen,8856.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/583,"Gemeinde Vorderthal, Elektrizitätswerkversorgung",CHE-116.014.451,Vorderthal,8857.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/420,"Gemeinde Wangen SZ, Elektrizitätswerk",CHE-115.249.566,Wangen SZ,8855.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/555,EW Wirth AG,CHE-104.073.636,Siebnen,8854.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/585,Gemeindewerke Arth Elektrizitäts- und Wasserwerk,CHE-108.953.720,Arth,6415.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/425,ebs Energie AG,CHE-105.979.887,Schwyz,6430.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/855,Elektrogenossenschaft Bisisthal,CHE-102.351.296,Bisisthal,6436.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/454,Elektrizitätswerk Obwalden,CHE-108.954.530,Kerns,6064.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/584,Gemeindewerk Beckenried,CHE-113.835.523,Beckenried,6375.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/628,Kantonales Elektrizitätswerk Nidwalden (EWN),CHE-108.953.967,Oberdorf NW,6370.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/785,Technische Betriebe Glarus,CHE-116.363.153,Glarus,8750.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/253,EGA Genossenschaft Allenwinden,CHE-102.087.946,Allenwinden,6319.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/489,EGH Elektro-Genossenschaft Hünenberg,CHE-106.915.039,Hünenberg,6331.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/774,Wasser- und Elektrizitätswerk Steinhausen AG,CHE-346.799.007,Steinhausen,6312.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/669,Romande Energie SA,CHE-105.952.948,Morges,1110.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/610,Gruyère Energie S.A.,CHE-104.815.533,Bulle,1630.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/548,EW JAUN ENERGIE AG,CHE-107.769.846,Jaun,1656.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/623,Industrielle Betriebe Murten,CHE-108.953.246,Murten,3280.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/535,Elektrizitätsversorgung Egerkingen,CHE-380.008.406,Egerkingen,4622.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/611,HEnergie Härkingen HEH,CHE-112.279.298,Härkingen,4624.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/150,Energie Kestenholz,CHE-115.306.879,Kestenholz,4703.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/164,Elektra Neuendorf,CHE-272.236.554,Neuendorf,4623.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/166,Elektra Niederbuchsiten (ENI),CHE-385.653.695,Niederbuchsiten,4626.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/572,Elektrizitätsversorgung Oberbuchsiten,CHE-114.694.739,Oberbuchsiten,4625.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/199,Elektra Wolfwil AG,CHE-103.975.045,Wolfwil,4628.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/190,Genossenschaft Elektra Thal,CHE-106.627.497,Matzendorf,4713.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/11,Aare Versorgungs AG (AVAG),CHE-106.844.310,Olten,4600.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/600,Elektra Genossenschaft Holderbank,CHE-106.145.844,Holderbank,4718.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/162,Elektra Mümliswil-Ramiswil Genossenschaft,CHE-103.285.360,Mümliswil,4717.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/119,Gemeinde Biezwil,CHE-115.095.151,Biezwil,4585.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/154,"Elektra Lüterkofen-Ichertswil, Stromversorgung",CHE-108.963.954,Lüterkofen,4571.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/183,"Einwohnergemeinde Schnottwil, Elektrizitätsversorgung",CHE-108.963.865,Schnottwil,3253.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/70,Primeo Netz AG,CHE-109.319.939,Münchenstein,4142.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/5,AEW Energie AG,CHE-105.981.944,Aarau,5000.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/615,Eniwa AG,CHE-105.522.039,Buchs AG,5033.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/536,EV Energieversorgung Biberist,CHE-112.528.544,Biberist,4562.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/249,EWD,CHE-112.340.928,Derendingen,4552.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/598,Genossenschaft Elektra Äusseres Wasseramt EAW,CHE-102.170.990,Etziken,4554.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/173,Genossenschaft ELEKTRA OEKINGEN HALTEN,CHE-106.154.197,Oekingen,4566.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/731,SWG,CHE-108.954.748,Grenchen,2540.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/534,eug Elektra Untergäu Genossenschaft,CHE-106.923.903,Kappel SO,4616.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/310,Elektra Fulenbach (EFU),CHE-114.670.785,Fulenbach,4629.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/834,Elektra Gretzenbach AG,CHE-113.695.647,Gretzenbach,5014.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/729,Städtische Betriebe Olten (SBO),CHE-114.663.839,Olten,4600.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/624,IWB Industrielle Werke Basel,CHE-108.955.038,Basel,4002.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/113,EBL (Genossenschaft Elektra Baselland),CHE-105.966.413,Liestal,4410.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/110,Genossenschaft Elektra Augst,CHE-103.869.035,Augst,4302.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/147,Genossenschaft Elektra Itingen,CHE-101.666.521,Itingen,4452.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/158,"Elektra Maisprach, Genossenschaft",CHE-102.466.077,Maisprach,4464.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/187,Genossenschaft Elektra Sissach,CHE-107.259.812,Sissach,4450.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/176,Elektra Reigoldswil Genossenschaft,CHE-106.641.296,Reigoldswil,4418.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/426,Elektrizitätswerk des Kantons Schaffhausen AG,CHE-103.184.351,Schaffhausen,8200.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/732,"Bereich Verwaltung, SH POWER",CHE-130.340.240,Schaffhausen,8200.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/778,"Gemeinde Hallau, Elektrizitätswerk",CHE-113.517.862,Hallau,8215.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/727,St. Gallisch-Appenzellische Kraftwerke AG,CHE-114.776.923,St. Gallen,9000.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/673,Säntis-Schwebebahn AG,CHE-105.771.789,Schwägalp (Säntis),9107.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/612,Hydrantenkorporation & Elektraversorgung Schönengrund,CHE-103.179.781,Schönengrund,9105.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/497,Elektrokorporation Wald - St. Peterzell,CHE-116.273.975,Schönengrund,9105.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/476,Elektrizitätswerk Urnäsch AG,CHE-107.073.265,Urnäsch,9107.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/488,Elektro Speicher-Trogen AG,CHE-109.285.223,Trogen,9043.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/313,"Gemeinde Grub, Elektra",CHE-112.588.492,Grub AR,9035.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/439,Elektrizitätswerk Heiden AG,CHE-107.067.425,Heiden,9410.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/496,Elektra-Korporation Schachen-Reute,CHE-108.963.629,Schachen b. Reute,9411.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/495,"Elektra-Korporation Reute, Elektrische Energie",CHE-113.520.901,Reute AR,9411.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/335,"Politische Gemeinde Rebstein, Elektrizitätsversorgung",CHE-105.597.853,Rebstein,9445.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/197,Elektra Walzenhausen,CHE-108.954.145,Walzenhausen,9428.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/98,Elektra Korporation EKW,CHE-108.923.104,Wolfhalden,9427.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/566,"Feuerschaugemeinde Appenzell, Energie- und Wasserversorgung",CHE-115.152.091,Appenzell,9050.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/168,Elektra Oberegg,CHE-115.866.658,Oberegg,9413.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/314,"Politische Gemeinde, Häggenschwil, Elektrizitätsversorgung",CHE-112.568.845,Häggenschwil,9312.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/266,Elektrizitätsgenossenschaft Muolen in Liquidation,CHE-107.286.134,Muolen,9313.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/672,St.Galler Stadtwerke,CHE-175.038.369,St. Gallen,9000.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/360,"Politische Gemeinde Wittenbach, Elektrizitätsversorgung",CHE-100.640.855,Wittenbach,9300.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/114,"Elektra Berg SG, Stromversorgung",CHE-108.964.698,Berg SG,9305.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/126,"Politische Gemeinde Eggersriet, Elektra",CHE-100.417.033,Eggersriet,9034.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/193,Elektra- und Wasserkorporation Grub SG,CHE-103.903.235,Grub SG,9036.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/748,Technische Betriebe Goldach,CHE-113.560.243,Goldach,9403.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/326,"Politische Gemeinde Mörschwil, Elektrizitätsversorgung",CHE-112.539.163,Mörschwil,9402.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/753,"Technische Betriebe, Stadt Rorschach",CHE-108.953.909,Rorschach,9400.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/339,"Politische Gemeinde Rorschacherberg, Elektrizitätsversorgung",CHE-114.802.532,Rorschacherberg,9404.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/350,"Politische Gemeinde Steinach, Elektrizitätsversorgung",CHE-114.802.472,Steinach,9323.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/191,"Politische Gemeinde Tübach, Elektrizitätsversorgung",CHE-108.962.854,Tübach,9327.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/195,Elektra Untereggen,CHE-101.671.574,Untereggen,9033.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/288,"Politische Gemeinde Au SG, Elektrizitätswerk",CHE-112.848.954,Au SG,9434.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/643,"Gemeinde Balgach, Elektrizitätsversorgung",CHE-112.851.614,Balgach,9436.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/644,"Elektra Berneck, Stromversorgung",CHE-108.960.105,Berneck,9442.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/569,"Politische Gemeinde Diepoldsau, Elektrizitätsversorgung",CHE-112.843.201,Diepoldsau,9444.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/786,"Werke Rheineck, Elektrizitätsversorgung",CHE-113.521.697,Rheineck,9424.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/754,"Technische Betriebe, Politische Gemeinde St. Margrethen",CHE-113.560.438,St. Margrethen SG,9430.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/797,"Elektrizitäts- und Wasser- Versorgung, Politische Gemeinde Thal",CHE-108.955.995,Thal,9425.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/294,"Politische Gemeinde Widnau, Elektra / Stromversorgung",CHE-112.853.145,Widnau,9443.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/728,Technische Betriebe Altstätten,CHE-115.690.626,Lüchingen,9450.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/128,"Gemeinde Eichberg, Elektra",CHE-108.961.671,Eichberg,9453.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/325,"Politische Gemeinde Marbach SG, Elektrizitätsversorgung",CHE-108.961.636,Marbach SG,9437.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/332,"Politische Gemeinde Oberriet SG, Elektrizitätsversorgung",CHE-112.843.477,Oberriet SG,9463.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/181,"Politische Gemeinde Rüthi, Elektrizitätsversorgung",CHE-114.802.495,Rüthi (Rheintal),9464.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/777,Elektrizitäts- und Wasserwerk der Stadt Buchs (EWB),CHE-113.521.711,Buchs SG,9470.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/134,Elektra Gams Genossenschaft,CHE-107.802.366,Gams,9473.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/435,"Technische Betriebe Grabs, Energie, Strom, Wasser",CHE-324.770.573,Grabs,9472.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/467,Elektrizitätswerk Sennwald Genossenschaft,CHE-105.900.762,Sennwald,9466.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/225,Elektrizitäts- und Wasserwerk (EW Sevelen),CHE-113.005.616,Sevelen,9475.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/494,"Strom- und Wasserversorgung, Dorfkorporation Oberschan",CHE-100.622.389,Oberschan,9479.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/67,Dorf- und Elektrokorporation Trübbach,CHE-108.963.061,Trübbach,9477.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/498,Dorfkorporation Weite,CHE-116.337.753,Weite,9476.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/368,"Elektrizitätswerk, Dorfkorporation Azmoos",CHE-108.956.339,Azmoos,9478.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/542,EVU Flums AG,CHE-105.451.623,Flums,8890.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/421,Murg Flums Energie,CHE-175.404.267,Murg,8877.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/637,"Martin Zeller AG, Elektrizitätswerk",CHE-100.009.444,Flums,8890.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/243,"Politische Gemeinde Mels, Elektrizitäts- & Wasserwerk",CHE-108.953.766,Mels,8887.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/455,"Elektrizitätswerk, Ortsgemeinde Quarten",CHE-108.953.884,Unterterzen,8882.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/480,"Politische Gemeinde Vilters-Wangs, Elektrizitätswerk Vilters-Wangs",CHE-115.253.817,Wangs,7323.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/775,Wasser- und Elektrizitätswerk Walenstadt,CHE-108.953.134,Walenstadt,8880.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/289,"Politische Gemeinde Benken SG, Elektrizitätsversorgung",CHE-114.765.517,Benken SG,8717.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/317,Elektrizitätsversorgung Kaltbrunn AG,CHE-107.286.513,Kaltbrunn,8722.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/532,EVS Energieversorgung Schänis AG,CHE-109.495.418,Schänis,8718.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/552,Elektrizitätswerk Schmerikon AG,CHE-107.293.418,Schmerikon,8716.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/478,Elektrizitätswerk Uznach AG,CHE-107.286.938,Uznach,8730.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/443,Elektrizitätswerk Jona-Rapperswil AG,CHE-105.973.181,Jona,8645.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/64,Dorfkorporation Ebnat-Kappel,CHE-113.559.412,Ebnat-Kappel,9642.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/499,Elektrokorporation Wintersberg-Bendel-Schwand,CHE-108.962.481,Ebnat-Kappel,9642.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/224,Elektrokorporation Blomberg-Brandholz,CHE-133.253.382,Ebnat-Kappel,9642.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/143,Genossenschaft Elektra Hemberg in Liquidation,CHE-102.414.175,Hemberg,9633.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/263,Elektrogenossenschaft Moos-Dieselbach,CHE-101.671.752,Wolfertswil,9116.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/63,Dorfkorporation Dicken,CHE-108.963.641,Dicken,9115.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/506,rwt Regionalwerk Toggenburg AG,CHE-108.953.890,Bazenheid,9602.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/157,Politische Gemeinde Lütisburg,CHE-115.052.408,Lütisburg,9604.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/65,"Dorfkorporation Mosnang, Elektrizitäts- und Wasserversorgung",CHE-105.603.117,Mosnang,9607.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/68,Dorfkorporation Wolfertswil,CHE-108.964.267,Wolfertswil,9116.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/747,Technische Betriebe Flawil (TBF),CHE-114.918.790,Flawil,9230.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/66,"Dorfkorporation Schwarzenbach SG, Elektrizität Wasser Gas TV",CHE-108.961.033,Schwarzenbach,9536.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/60,"Dorfkorporation Bichwil, Elektrizitätswerk",CHE-108.963.090,Bichwil,9248.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/330,"Gemeinde Oberbüren, Elektra / Stromversorgung",CHE-112.539.097,Oberbüren,9245.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/167,Elektra Niederbüren Stromversorgung,CHE-108.955.877,Niederbüren,9246.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/761,Technische Gemeindebetriebe Bischofszell,CHE-108.955.452,Bischofszell,9220.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/449,"Politische Gemeinde Niederhelfenschwil, Elektra / Stromversorgung",CHE-108.961.599,Niederhelfenschwil,9527.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/485,"Politische Gemeinde Zuzwil, Elektrizitätswerk",CHE-114.914.094,Zuzwil SG,9524.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/756,"Politische Gemeinde Waldkirch, Abteilung Elektra",CHE-115.250.552,Waldkirch,9205.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/107,Elektra Andwil Stromversorgung,CHE-108.955.972,Andwil,9204.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/649,"Politische Gemeinde Gaiserwald, Elektrizitätsversorgung",CHE-108.963.210,Abtwil,9030.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/737,Stadtwerke Gossau,CHE-114.834.012,Gossau SG,9200.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/479,"Politische Gemeinde Vaz/Obervaz, Elektrizitätswerk / -Versorgung",CHE-113.560.645,Lenzerheide,7078.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/527,"Gemeinde Lantsch/Lenz, Elektrizitätsversorgung",CHE-112.549.960,Lantsch/Lenz,7083.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/780,"Gemeinde Schmitten, Stromversorgung",CHE-115.978.642,Schmitten (Albula),7493.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/846,Albula Netz AG,CHE-313.230.373,Filisur,7477.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/19,"Comune di Brusio, Erogazione d'Energia Elettrica",CHE-113.514.467,Brusio,7743.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/618,"Comune di Poschiavo, Azienda elettrica",CHE-113.176.471,Poschiavo,7742.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/662,Repower AG,CHE-103.176.251,Brusio,7743.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/613,Axpo Hydro Surselva AG,CHE-101.421.681,Domat/Ems,7013.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/417,Elektrizitätswerk Vals (EW Vals),CHE-112.610.105,Vals,7132.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/800,Kraftwerke Zervreila AG,CHE-101.399.308,Vals,7132.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/408,"Gemeinde Scharans, Elektrizitätswerk",CHE-112.569.106,Scharans,7412.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/821,"Gemeinde Sils im Domleschg, Elektrizitätswerk",CHE-106.253.669,Sils im Domleschg,7411.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/811,Elektrizitätswerk der Stadt Zürich,CHE-368.874.640,Zürich,8050.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/822,"Gemeinde Thusis, Energieversorgung",CHE-113.208.148,Thusis,7430.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/531,"Gemeinde Andeer, Elektrizitätswesen",CHE-112.577.212,Andeer,7440.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/824,"Gemeinde Sufers, Stromverkauf",CHE-115.060.827,Sufers,7434.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/471,Rhiienergie AG (rhiienergie),CHE-101.486.806,Tamins,7015.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/567,Flims Trin Energie AG,CHE-416.802.131,Flims Dorf,7017.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/448,Elektrizitätswerk Mulin,CHE-114.833.969,Trin,7014.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/72,EE Energia Engiadina,CHE-113.534.642,Scuol,7550.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/533,Engadiner Kraftwerke AG,CHE-105.768.959,Zernez,7530.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/57,Gemeinde Zernez,CHE-228.101.985,Zernez,7530.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/462,EW - Samnaun,CHE-412.827.971,Samnaun-Compatsch,7562.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/817,"Comune di Bregaglia, Azienda Elettrica",CHE-115.580.883,Promontogno,7606.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/663,Repower Klosters AG,CHE-100.550.459,Klosters,7250.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/468,St. Moritz Energie,CHE-108.953.861,St. Moritz,7500.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/406,Energia Samedan,CHE-403.681.208,Samedan,7503.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/857,Gemeinde S-chanf Energia S-chanf,CHE-278.510.400,S-chanf,7525.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/25,Azienda Elettrica Grevasalvas,CHE-439.680.689,Plaun da Lej,7517.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/13,"Comune di Buseno, Azienda Elettrica",CHE-208.244.558,Buseno,6542.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/833,Società Elettrica Sopracenerina SA (Mesolcina),CHE-999.999.833,Locarno,6601.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/809,Consorzio Energia Elettrica Calanca,CHE-108.871.878,Augio,6548.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/27,"Comune di Lostallo, Azienda Elettrica",CHE-114.921.697,Lostallo,6558.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/858,Media Mesolcina Energia,CHE-168.775.600,Soazza,6562.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/21,"Comune Politico di Mesocco, Azienda Elettrica",CHE-113.562.420,Mesocco,6563.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/23,"Comune di Soazza, Azienda Elettrica Comunale",CHE-112.571.706,Soazza,6562.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/14,"Comune di Cama, Azienda Elettrica Comunale",CHE-112.564.126,Cama,6557.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/26,Azienda Elettrica Comunale,CHE-115.684.560,Leggia,6556.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/808,"Società Semplice Tra I Comuni, Concedenti Elin, Prestazioni di Servizio",CHE-104.317.270,Roveredo GR,6535.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/659,Provedimaint electric Val Müstair (PEM),CHE-108.956.204,Sta. Maria Val Müstair,7536.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/557,EWD Elektrizitätswerk Davos AG,CHE-103.187.651,Davos Platz,7270.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/617,IBC Energie Wasser Chur (IBC),CHE-108.953.938,Chur,7004.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/660,Rabiosa Energie,CHE-113.521.958,Churwalden,7075.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/10,Arosa Energie,CHE-458.596.026,Arosa,7050.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/416,"Politische Gemeinde Tschiertschen, Elektrizitätswerk",CHE-100.612.557,Praden,7063.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/384,Stadt Chur,CHE-174.698.209,Chur,7000.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/574,Trimmiser Industrielle Betriebe (TIB),CHE-114.774.976,Trimmis,7203.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/442,"Politische Gemeinde Jenins, Energieversorgung",CHE-115.985.984,Jenins,7307.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/6,AG Elektrizitätswerk Maienfeld,CHE-108.732.136,Maienfeld,7304.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/641,"Ovra Electrica Medel, Elektrizitätswerk",CHE-108.960.648,Curaglia,7184.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/505,energia alpina,CHE-112.166.151,Sedrun,7188.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/749,TB Gränichen Energie AG,CHE-205.935.844,Gränichen,5722.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/582,"Einwohnergemeinde Muhen, Elektrizitaetsversorgung",CHE-112.570.428,Muhen,5037.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/752,"Gemeinde Oberentfelden, Elektrizitätsversorgung",CHE-115.256.649,Oberentfelden,5036.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/839,Energie Oberes Fricktal AG,CHE-384.428.919,Gipf-Oberfrick,5073.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/755,TBS Strom AG,CHE-203.025.931,Suhr,5034.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/667,Regionalwerke AG Baden,CHE-106.843.428,Baden,5400.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/88,Gemeinde Bellikon,CHE-115.072.807,Bellikon,5454.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/746,"Einwohnergemeinde Birmenstorf AG, Elektrizitätsversorgung",CHE-113.535.280,Birmenstorf AG,5413.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/127,Genossenschaft Elektra Ehrendingen,CHE-104.092.651,Ehrendingen,5420.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/311,EV Gebenstorf AG,CHE-115.951.347,Gebenstorf,5412.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/238,"Gemeinde Killwangen, Elektrizitätsversorgung",CHE-112.577.235,Killwangen,8956.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/211,Elektra-Genossenschaft Künten,CHE-107.130.868,Künten,5444.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/447,"Gemeinde Mellingen, Elektrizitätsversorgung",CHE-112.798.440,Mellingen,5507.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/590,Elektrizität Wasser Neuenhof ewn,CHE-430.141.802,Neuenhof,5432.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/171,Genossenschaft ELEKTRA Oberrohrdorf,CHE-103.375.891,Oberrohrdorf,5452.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/275,Elektrizitäts-Genossenschaft Siggenthal,CHE-100.082.211,Nussbaumen AG,5415.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/123,genossenschaft elektra busslingen,CHE-100.572.780,Remetschwil,5453.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/92,"ELEKTRA REMETSCHWIL, Genossenschaft",CHE-102.269.588,Remetschwil,5453.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/348,"Gemeinde Spreitenbach, Elektrizitätsversorgung",CHE-114.801.685,Spreitenbach,8957.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/804,Energie Wettingen AG,CHE-336.863.075,Wettingen,5430.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/482,"Einwohnergemeinde Wohlenschwil, Elektrizitätsversorgung",CHE-112.546.631,Wohlenschwil,5512.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/483,"Einwohnergemeinde Würenlingen, Elektrizitätsversorgung",CHE-109.025.018,Würenlingen,5303.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/759,Technische Betriebe Würenlos,CHE-484.802.622,Würenlos,5436.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/204,Elektra Genossenschaft Arni-Islisberg,CHE-101.730.797,Arni AG,8905.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/236,"Gemeinde Berikon, Elektrizitätsversorgung",CHE-112.544.388,Berikon,8965.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/145,Elektrizitätsgenossenschaft Hermetschwil-Staffeln,CHE-102.266.791,Hermetschwil-Staffeln,5626.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/293,"Gemeinde Büttikon, Abt. Elektrizitätsversorgung",CHE-115.935.897,Büttikon AG,5619.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/594,Gemeindewerke Villmergen,CHE-108.956.405,Villmergen,5612.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/125,"Gemeinde Eggenwil, Elektrizitätsversorgung",CHE-112.535.076,Eggenwil,5445.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/90,"Elektra-Genossenschaft, Fischbach-Göslikon",CHE-102.120.437,Fischbach-Göslikon,5525.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/261,Elektrizitätsgenossenschaft Jonen,CHE-104.092.473,Jonen,8916.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/450,"Einwohner- & Ortsbürgergemeinde Niederwil AG, Elektrizitätsversorgung",CHE-105.334.727,Niederwil AG,5524.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/170,Elektra Genossenschaft Oberlunkhofen,CHE-102.125.452,Oberlunkhofen,8917.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/81,"Gemeinde Oberwil-Lieli, Elektrizitätsversorgung",CHE-112.570.316,Oberwil-Lieli,8966.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/271,Elektra Rudolfstetten-Friedlisberg AG,CHE-102.773.415,Rudolfstetten,8964.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/196,"Einwohnergemeinde Unterlunkhofen, Elektrizitätsversorgung",CHE-105.606.162,Unterlunkhofen,8918.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/96,Elektra Widen Betriebs AG,CHE-426.285.214,Widen,8967.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/614,IB Wohlen AG,CHE-109.340.477,Wohlen AG,5610.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/201,"Einwohnergemeinde Zufikon, Elektrizitätsversorgung",CHE-105.627.425,Zufikon,5621.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/616,IBB Strom AG,CHE-109.261.501,Brugg AG,5200.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/291,"Einwohnergemeinde Bözen, Elektrizitätsversorgung",CHE-112.607.267,Bözen,5076.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/237,"Gemeinde Elfingen, Elektrizitätsversorgung",CHE-115.076.107,Bözen,5076.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/160,Elektra Mettauertal und Umgebung Genossenschaft (EMU),CHE-101.353.513,Hottwil,5277.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/232,Elektrizitäts - Genossenschaft Mülligen,CHE-102.192.514,Mülligen,5243.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/269,Elektrizitäts-Genossenschaft Riniken (EGR),CHE-103.369.695,Riniken,5223.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/355,"Gemeinde Thalheim, Elektrizitätsversorgung",CHE-112.571.304,Thalheim AG,5112.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/358,"Einwohnergemeinde Villigen, Elektrizitätsversorgung",CHE-112.540.568,Villigen,5234.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/278,Gemeinde Villnachern,CHE-115.076.538,Villnachern,5213.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/579,"Einwohnergemeinde Windisch, Elektrizitätsversorgung",CHE-114.795.435,Windisch,5210.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/745,"Gemeinde Beinwil am See, Elektrizitätswerk",CHE-113.535.222,Beinwil am See,5712.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/564,EWS Energie AG,CHE-104.848.308,Reinach AG,5734.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/427,"Einwohnergemeinde Dürrenäsch, Elektrizitätsversorgung",CHE-112.610.275,Dürrenäsch,5724.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/344,"Gemeinde Schöftland, Elektrizitätsversorgung",CHE-112.798.233,Schöftland,5040.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/354,"Gemeinde Teufenthal, Elektrizitätsversorgung",CHE-112.614.215,Teufenthal,5723.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/207,Elektra Genossenschaft Gansingen in Liquidation,CHE-103.926.532,Gansingen,5272.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/169,Elektra-Genossenschaft Gipf-Oberfrick,CHE-101.657.858,Gipf-Oberfrick,5073.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/316,"Gemeinde Kaisten, Elektrizitätsversorgung",CHE-112.544.313,Kaisten,5082.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/730,"Einwohnergemeinde Laufenburg, Städt. Elektrizitätsversorung",CHE-113.563.135,Laufenburg,5080.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/826,Elektra-Genossenschaft Oberhof,CHE-102.468.389,Oberhof,5062.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/188,"Einwohnergemeinde Sisseln, Strom",CHE-112.537.164,Sisseln AG,4334.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/356,"Gemeinde Ueken, Elektrizitätsversorgung",CHE-112.537.767,Ueken,5028.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/816,"Gemeinde Wittnau, Stromverteilung",CHE-112.564.497,Wittnau,5064.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/796,Elektra Genossenschaft Wölflinswil,CHE-103.986.540,Wölflinswil,5063.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/241,"Einwohnergemeinde Zeihen, Elektra, Elektrizitätsversorgung",CHE-112.798.612,Zeihen,5079.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/306,"Einwohnergemeinde Dintikon, Elektrizitätswerk",CHE-113.506.545,Dintikon,5606.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/83,Technische Betriebe Seon AG,CHE-280.163.354,Seon,5703.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/750,Energie Hunzenschwil AG (ENH),CHE-378.786.227,Hunzenschwil,5502.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/741,SWL Energie AG,CHE-109.698.660,Lenzburg,5600.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/666,RTB Regionale Technische Betriebe,CHE-112.789.719,Wildegg,5103.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/340,"Gemeinde Rupperswil, Elektrizitätsversorgung",CHE-112.545.962,Rupperswil,5102.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/463,"Einwohnergemeinde Schafisheim, Elektrizitätsversorgung",CHE-112.558.462,Schafisheim,5503.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/364,"Gemeinde Staufen, Elektrizitätswerk",CHE-112.558.321,Staufen,5603.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/86,ELEKTRA Genossenschaft Abtwil,CHE-102.196.593,Abtwil AG,5646.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/228,Elektrizitätsgenossenschaft Aristau,CHE-100.236.247,Aristau,5628.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/111,Elektra Genossenschaft Auw,CHE-101.947.807,Auw,5644.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/121,Gemeinde Muri (AG),CHE-115.080.238,Muri AG,5630.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/806,Elektrizitätsgenossenschaft Beinwil/Freiamt,CHE-100.202.550,Beinwil (Freiamt),5637.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/115,"Gemeinde Besenbüren, Elektrizitätsversorgung",CHE-112.587.618,Besenbüren,5627.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/116,"Einwohnergemeinde Bettwil, Elektrizitätsversorgung",CHE-112.563.977,Bettwil,5618.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/229,Elektrizitäts-Genossenschaft Boswil-Bünzen,CHE-107.114.757,Boswil,5623.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/95,Elektra Genossenschaft Waldhäusern,CHE-102.173.385,Boswil,5623.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/73,Energie Freiamt AG,CHE-108.470.597,Muri AG,5630.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/135,Elektrizitätsversorgung Geltwil,CHE-100.202.780,Geltwil,5637.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/254,Elektrizitäts-Genossenschaft Benzenschwil,CHE-100.603.133,Benzenschwil,5636.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/262,Elektrizitäts-Genossenschaft Merenschwand,CHE-103.363.907,Merenschwand,5634.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/265,Elektrizitätsgenossenschaft Mühlau,CHE-101.689.692,Mühlau,5642.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/491,Elektro-Genossenschaft Oberrüti,CHE-102.468.573,Oberrüti,5647.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/93,Elektra-Genossenschaft Rottenschwil-Werd,CHE-102.466.226,Rottenschwil,8919.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/227,Elektrizitäts-Genossenschaft Aettenschwil,CHE-104.092.438,Aettenschwil,5645.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/186,Elektrizitätsgenossenschaft Sins,CHE-106.292.729,Sins,5643.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/212,ELEKTRAGENOSSENSCHAFT OLSBERG,CHE-100.375.794,Olsberg,4305.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/537,"Einwohnergemeinde Zeiningen, Elektrizitätsversorgung",CHE-112.795.878,Zeiningen,4314.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/743,tba energie ag,CHE-280.633.868,Aarburg,4663.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/371,Gemeinde Brittnau,CHE-115.080.534,Brittnau,4805.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/251,EWK Energie AG,CHE-115.185.475,Kölliken,5742.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/328,"Gemeinde Murgenthal, Elektrizitätsversorgung",CHE-113.563.885,Murgenthal,4853.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/247,EW Oftringen AG,CHE-114.618.945,Oftringen,4665.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/551,EW Rothrist AG,CHE-109.361.060,Rothrist,4852.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/740,StWZ Energie AG,CHE-109.339.741,Zofingen,4800.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/352,"Gemeinde Strengelbach, Elektrizitätswerk",CHE-112.607.221,Strengelbach,4802.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/359,"Gemeinde Vordemwald, Elektrizitätsversorgung",CHE-112.793.603,Vordemwald,4803.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/87,Elektra Genossenschaft Baldingen,CHE-102.120.880,Baldingen,5333.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/256,Elektra Böttstein,CHE-103.358.869,Böttstein,5315.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/149,Elektra Genossenschaft Kaiserstuhl,CHE-196.566.964,Nussbaumen,5415.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/239,Gemeinde Klingnau,CHE-475.580.612,Klingnau,5313.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/152,Elektra Genossenschaft Leibstadt,CHE-102.467.444,Leibstadt,5325.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/91,Elektragenossenschaft Mellikon,CHE-104.043.575,Nussbaumen,5415.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/178,Elektra Genossenschaft Rietheim,CHE-480.319.350,Nussbaumen,5415.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/138,Genossenschaft Elektra Schneisingen in Liquidation,CHE-103.360.151,Schneisingen,5425.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/213,Gemeinde Siglistorf,CHE-115.081.427,Siglistorf,5462.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/280,Elektra-Genossenschaft Siglistorf-Wislikofen-Mellstorf,CHE-309.184.729,Siglistorf,5462.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/736,Arbon Energie AG,CHE-102.722.524,Arbon,9320.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/558,Genossenschaft Elektrizitäts- und Wasserwerk Dozwil,CHE-100.713.448,Dozwil,8582.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/218,Genossenschaft Elektra Hegi in Liquidation,CHE-102.286.322,Winden,9315.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/89,Genossenschaft Elektra Betenwil-Baumannshaus in Liquidation,CHE-100.692.177,Roggwil TG,9325.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/206,Genossenschaft Elektra Egnach,CHE-102.375.919,Egnach,9322.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/189,Elektra Steinebrunn,CHE-100.577.062,Neukirch (Egnach),9315.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/233,Genossenschaft Elektra Winden in Liquidation,CHE-102.375.977,Winden,9315.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/165,Genossenschaft Elektra Neukirch-Egnach,CHE-103.353.292,Neukirch (Egnach),9315.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/209,ELEKTRA GENOSSENSCHAFT HEFENHOFEN,CHE-102.404.840,Hefenhofen,8580.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/545,Genossenschaft EW Elektra Auenhofen,CHE-107.080.791,Hefenhofen,8580.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/141,Genossenschaft Elektra Hatswil,CHE-102.095.236,Hefenhofen,8580.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/205,Elektrizitätsgenossenschaft Brüschwil-Sonnenberg,CHE-102.404.863,Amriswil,8580.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/231,Elektra Horn AG,CHE-445.926.634,Horn,9326.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/137,Elektra Kesswil,CHE-100.497.061,Kesswil,8593.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/133,Elektra Freidorf-Watt,CHE-101.784.445,Roggwil TG,9325.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/179,Genossenschaft Elektra Roggwil-Freidorf,CHE-374.453.181,Roggwil,9325.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/606,Genossenschaft EW Romanshorn,CHE-110.050.738,Romanshorn,8590.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/182,romanshorn,CHE-100.195.861,Salmsach,8599.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/276,Elektra-Genossenschaft Sommeri,CHE-102.070.696,Sommeri,8580.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/744,Regio Energie Amriswil (REA),CHE-302.980.932,Amriswil,8580.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/100,Elektrakorporation Engishofen,CHE-115.714.244,Erlen,8586.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/646,"Gemeinde Erlen, Elektrizitätsversorgung",CHE-108.962.794,Erlen,8586.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/762,"Technische Gemeindebetriebe Hauptwil-Gottshaus, Elektrizitätsversorgung",CHE-108.960.022,Hauptwil,9213.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/385,"Politische Gemeinde Hohentannen, Stromversorgung",CHE-108.964.439,Hohentannen,9216.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/365,"Politische Gemeinde Kradolf-Schönenberg, Elektrizität",CHE-113.524.632,Schönenberg an der Thur,9215.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/411,"Gemeinde Sulgen, Elektrizitätsversorgung",CHE-108.956.954,Sulgen,8583.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/200,Elektra Zihlschlacht-Riet,CHE-108.963.977,Zihlschlacht,8588.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/658,"Politische Gemeinde Zihlschlacht-Sitterdirf, Elektrizität",CHE-113.503.251,Zihlschlacht,8588.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/376,"Politische Gemeinde Basadingen-Schlattingen , Elektrizität",CHE-108.960.246,Basadingen,8254.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/305,"Gemeinde Diessenhofen, Elektrizitätsversorgung",CHE-112.538.063,Diessenhofen,8253.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/343,"Politische Gemeinde Schlatt, Elektrizitätversorgung",CHE-108.961.079,Schlatt TG,8252.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/208,Elektra Genossenschaft Guntershausen in Liquidation,CHE-102.404.521,Guntershausen b. Aadorf,8357.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/202,Gemeinde Wängi,CHE-115.083.998,Wängi,9545.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/223,Genossenschaft Elektra Wittenwil und Umgebung,CHE-102.404.136,Wittenwil,9547.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/544,Elektrizitätswerk Aadorf,CHE-108.953.536,Aadorf,8355.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/142,Elektra Häuslenen,CHE-108.226.494,Häuslenen,8522.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/308,"Politische Gemeinde Felben-Wellhausen, Elektrizitätsversorgung",CHE-108.962.564,Felben-Wellhausen,8552.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/784,Thurplus,CHE-108.960.329,Frauenfeld,8500.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/648,"Politische Gemeinde Gachnang, Elektrizitätversorgung",CHE-112.511.058,Gachnang,8547.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/807,Werkbetriebe-Korporation Kefikon,CHE-107.666.873,Kefikon TG,8546.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/651,"Politische Gemeinde Hüttlingen, Elektrizitätswerk",CHE-112.553.045,Hüttlingen,8553.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/783,Werkbetrieb der Dorfgemeinde Matzingen,CHE-183.224.856,Matzingen,9548.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/399,"Politische Gemeinde Neunforn, Elektrizitätsversorgung",CHE-108.961.990,Oberneunforn,8526.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/410,"Gemeinde Stettfurt, Elektrizitätswerk",CHE-108.963.109,Stettfurt,9507.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/766,"Gemeinde Thundorf, Elektrizitätswerk",CHE-106.253.994,Thundorf,8512.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/781,WASSER&ELEKTRAKORPORATION TRÜTTLIKON,CHE-101.178.279,Uesslingen,8524.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/528,"Politische Gemeinde Uesslingen-Buch, Elektrizitätswerk",CHE-108.962.104,Uesslingen,8524.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/575,"Gemeinde Warth-Weiningen, Elektrizitätsversorgung",CHE-115.985.139,Weiningen TG,8532.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/642,"Politische Gemeinde Altnau, Elektrizitätsversorgung",CHE-112.540.640,Altnau,8595.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/124,"Politische Gemeinde Bottighofen, Elektrizitätsversorgung",CHE-112.546.186,Bottighofen,8598.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/430,"Einheitsgemeinde Ermatingen, Elektrizitätsversorgung",CHE-114.799.226,Ermatingen,8272.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/791,"Politische Gemeinde Gottlieben, Elektrizitätsversorgung",CHE-108.960.039,Gottlieben,8274.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/217,Gemeinde Güttingen,CHE-115.083.521,Güttingen,8594.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/383,"Gemeinde Güttingen, Elektrizitätswerk",CHE-100.609.259,Güttingen,8594.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/570,"Technische Betriebe Kemmental, Stromverkauf",CHE-114.147.710,Siegershausen,8573.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/751,"Energie Kreuzlingen, Stadt Kreuzlingen",CHE-113.520.433,Kreuzlingen,8280.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/387,Elektrizitaetswerk Langrickenbach,CHE-108.962.593,Langrickenbach,8585.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/388,"Politische Gemeinde Lengwil, Elektrizitätswerk",CHE-108.957.729,Lengwil,8574.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/654,"Polit. Gemeinde Münsterlingen, Elektra",CHE-106.270.739,Münsterlingen,8596.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/470,"Politische Gemeinde Tägerwilen, Elektrizitätswerk",CHE-114.799.491,Tägerwilen,8274.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/656,"Politische Gemeinde Wäldi, Werkbetrieb",CHE-115.977.022,Hefenhausen,8564.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/764,"Technische Werke der Politischen Gemeinde Affeltrangen, Abwasserentsorgung",CHE-108.962.512,Affeltrangen,9556.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/645,"Politische Gemeinde Bettwiesen, Elektra",CHE-108.961.837,Bettwiesen,9553.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/112,Genossenschaft Werk Bichelsee-Balterswil,CHE-115.720.931,Balterswil,8362.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/769,"Politische Gemeinde Braunau, Elektrizitätsversorgung",CHE-113.835.569,Braunau,9502.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/768,"Gemeinde Eschlikon, Elektrizitätswerk",CHE-108.957.043,Eschlikon TG,8360.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/279,Genossenschaft Elektra Vogelsang,CHE-102.255.830,Dussnang,8374.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/131,Elektra Fischingen in Liquidation,CHE-102.104.585,Fischingen,8376.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/69,elektrizität & wasser dussnang in Liquidation,CHE-102.408.507,Dussnang,8374.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/856,Genossenschaft Energie Fischingen,CHE-209.750.321,Dussnang,8374.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/423,"Gemeinde Lommis, Elektrizitätsversorgung",CHE-108.957.600,Lommis,9506.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/244,Genossenschaft EW Münchwilen (EWM),CHE-107.095.580,Münchwilen TG,9542.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/304,Politische Gemeinde Rickenbach TG Elektrizitätsversorgung,CHE-108.961.659,Rickenbach b. Wil,9532.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/103,Elektra Stehrenberg-Lanterswil-Toos,CHE-107.709.347,Schönholzerswilen,8577.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/604,Elektra-Genossenschaft Schönholzerswilen,CHE-109.557.597,Schönholzerswilen,8577.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/819,Genossenschaft Elektra Hub-Busswil in Liquidation,CHE-101.692.004,Busswil TG,8371.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/553,EW Sirnach AG,CHE-109.564.522,Sirnach,8370.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/767,"Politische Gemeinde Tobel-Tägerschen, Elektrizitätsversorgung",CHE-313.302.682,Tobel,9555.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/763,"Munizipalgemeinde Wängi, Elektrititätswerk",CHE-108.957.066,Wängi,9545.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/148,Elektra Jakobstal,,,
+https://energy.ld.admin.ch/elcom/electricityprice/operator/657,"Politische Gemeinde Wilen b. Wil, Elektrizitätsversorgung",CHE-114.801.248,Wilen,9535.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/234,"Gemeinde Wuppenau, Elektrizitätsversorgung",CHE-330.241.633,Wuppenau,9514.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/378,"Politische Gemeinde Berlingen, Elektizitätsversorgung",CHE-108.961.748,Berlingen,8267.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/805,"Politische Gemeinde Eschenz, Elektrizitätswerk",CHE-112.538.175,Eschenz,8264.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/650,"Politische Gemeinde Herdern Abwasser, Wasser- & Elektragen. Technische Werke",CHE-113.850.072,Lanzenneunforn,8506.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/815,Elektra-Genossenschaft Homburg,CHE-102.266.897,Homburg,8508.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/386,"Politische Gemeinde Hüttwilen, Elektrizitätswerk",CHE-108.964.178,Hüttwilen,8536.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/393,"Politische Gemeinde Mammern, Elektrizität",CHE-113.525.790,Mammern,8265.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/653,"Einheitsgemeinde Müllheim, Elektrizitätsversorgung",CHE-100.616.845,Müllheim Dorf,8555.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/403,Politische Gemeinde Pfyn,CHE-115.084.242,Pfyn,8505.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/456,"Einheitsgemeinde Raperswilen, Elektrizität",CHE-115.973.461,Raperswilen,8558.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/375,"Gemeinde Salenstein, Stromversorgung",CHE-108.961.435,Salenstein,8268.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/733,Politische Gemeinde Steckborn,CHE-115.084.271,Steckborn,8266.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/422,"Gemeinde Wagenhausen, Elektrizitätsversorgung",CHE-108.957.586,Kaltenbach,8259.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/782,"Gemeinde Amlikon-Bissegg, Stromversorgung",CHE-108.965.692,Amlikon-Bissegg,8514.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/760,"Technische Gemeindebetriebe Berg, Gas-Strom-Und Wasserverteilung",CHE-108.963.173,Berg TG,8572.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/765,"Politische Gemeinde Birwinken, Elektrizitätsversorgung",CHE-108.957.617,Mattwil,8585.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/372,Elektrizitätswerk Bürglen AG,CHE-101.110.904,Bürglen TG,8575.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/380,"Politische Gemeinde Bussnang, Elektrizitätsversorgung",CHE-108.965.309,Bussnang,9565.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/652,"Politische Gemeinde Märstetten, Elektrizitätsversorgung",CHE-112.546.559,Märstetten,8560.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/757,Technische Betriebe Weinfelden AG,CHE-109.412.510,Weinfelden,8570.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/216,Elektrakorporation Engwang-Hof,,,
+https://energy.ld.admin.ch/elcom/electricityprice/operator/481,"Politische Gemeinde Wigoltingen, Elektrizitätswerk",CHE-108.961.926,Wigoltingen,8556.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/214,Elektrakorporation Dangwang,,,
+https://energy.ld.admin.ch/elcom/electricityprice/operator/222,Elektrakorporation Wagerswil Wagerswil,CHE-314.094.902,Wagerswil,8564.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/33,Azienda Multiservizi Bellinzona (AMB),CHE-483.066.777,Bellinzona,6500.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/712,Società Elettrica Sopracenerina SA (Ticino),CHE-105.893.814,Locarno,6600.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/28,AZIENDA ELETTRICA DI MASSAGNO (AEM) SA,CHE-109.070.415,Massagno,6900.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/16,Azienda energia comunale,CHE-496.470.952,Airolo,6780.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/17,"Azienda Elettrica Comunale Bedretto, Commercio Energia Elettrica",CHE-116.338.557,Bedretto,6781.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/20,"Comune di Ascona, Azienda Elettrica Comunale",CHE-114.878.297,Ascona,6612.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/31,Aziende Industriali di Lugano (AIL) SA,CHE-105.969.920,Lugano,6900.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/22,Azienda Elettrica Comunale di Ponte Tresa,CHE-108.955.794,Ponte Tresa,6988.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/2,AGE SA,CHE-108.955.110,Chiasso,6830.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/32,"Aziende Industriali Mendrisio, Sezione Elettricità",CHE-114.866.176,Mendrisio,6850.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/8,"Comune di Stabio, Elettrica",CHE-114.866.325,Stabio,6855.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/568,Forces Motrices de l'Avançon SA,CHE-106.823.147,Bex,1880.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/719,Société Electrique des Forces de l'Aubonne SA (SEFA),CHE-105.733.725,Aubonne,1170.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/690,"Commune de Belmont, Electricité",CHE-113.382.680,Belmont-sur-Lausanne,1092.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/709,SIE SA,CHE-106.840.789,Crissier,1023.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/675,Services Industriels de Lausanne,CHE-108.956.664,Lausanne,1003.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/698,"Service Industriel de la Commune, Pully",CHE-105.618.946,Pully,1009.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/700,"Commune de Lutry, Electricité",CHE-105.626.437,Lutry,1095.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/723,Société Electrique Intercommunale de la Côte SA,CHE-102.056.905,Gland,1196.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/703,Services industriels de la Ville de Nyon,CHE-108.954.903,Nyon 2,1260.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/721,VOé distribution SA,CHE-346.828.867,Vallorbe,1337.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/717,Commune Arnex-sur-Orbe,CHE-114.871.415,Arnex-sur-Orbe,1321.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/718,Société Electrique de la Vallée de Joux S.A.,CHE-106.385.472,Orient,1341.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/631,"Service des Energies, Commune d'Yverdon-les-Bains",CHE-108.954.292,Yverdon-les-Bains,1400.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/556,EnBAG Netze AG,CHE-114.571.930,Gamsen,3900.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/771,VED Visp Energie Dienste AG,CHE-110.362.333,Visp,3930.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/739,"Gemeinde Simplon Dorf, Elektrizitätsversorgung",CHE-112.571.132,Simplon-Dorf,3907.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/818,"Gemeinde Gondo-Zwischenberg, Stromversorgung",CHE-113.274.843,Gondo,3907.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/685,Genedis SA,CHE-105.901.230,Vernayaz,1904.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/689,SEDRE SA,CHE-115.271.382,Le Châble VS,1934.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/47,"Commune de Bourg-St-Pierre, Service électrique",CHE-116.332.106,Bourg-St-Pierre,1946.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/829,Société des Forces Motrices du Grand-St-Bernard SA,CHE-101.365.686,Bourg-St-Pierre,1946.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/840,DransGrid SA,CHE-416.175.601,Orsières,1937.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/677,"Commune de Liddes, Services Economiques, Distribution d'énergie",CHE-108.964.907,Liddes,1945.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/44,Services Industriels d'Orsières,CHE-162.243.380,Orsières,1937.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/687,Commune de Sembrancher,CHE-114.859.578,Sembrancher,1933.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/688,Commune de Vollèges,CHE-114.859.532,Vollèges,1941.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/431,endigo Holding AG,CHE-107.893.647,Ernen,3995.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/255,Elektrizitätsgenossenschaft Binn,CHE-102.331.477,Binn,3996.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/452,Elektrizitätswerk Obergoms AG,CHE-107.914.120,Münster VS,3985.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/546,Immobilien Gletsch AG,CHE-100.456.458,Obergesteln,3988.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/665,RELL AG,CHE-407.914.038,Susten,3952.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/710,Sierre-Energie SA Siesa,CHE-107.694.042,Sierre,3960.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/681,"Commune de Bovernier, Electricité",CHE-114.929.612,Bovernier,1932.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/693,"Commune de Fully, Services industriels",CHE-114.918.270,Fully,1926.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/714,Forces Motrices de Martigny-Bourg S.A.,CHE-101.199.531,Martigny,1920.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/798,Sinergy Infrastructure SA,CHE-109.405.438,Martigny,1920.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/680,"Commune de Trient, Electricité",CHE-112.588.204,Trient,1929.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/670,Production Electrique de Champéry SA,CHE-114.379.700,Champéry,1874.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/725,"Romande Energie SA, succursale de Martigny",CHE-484.350.376,Martigny,1920.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/701,Monthey Energies SA,CHE-264.518.200,Monthey,1870.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/832,"Romande Energie Services SA, succursale de Martigny",CHE-132.224.863,Martigny,1920.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/541,EVTL Energieversorgung Talschaft Lötschen AG,CHE-112.717.252,Wiler (Lötschen),3918.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/71,Gemeinde Bürchen,CHE-114.856.605,Bürchen,3935.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/381,"Burgergemeinde Eischoll, Elektrizitätswerk",CHE-115.895.915,Eischoll,3943.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/503,ENAG Energiedienste Niedergesteln AG,CHE-112.162.041,Raron,3942.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/540,EVR Energieversorgung Raron AG,CHE-111.781.282,Raron,3942.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/475,"Gemeinde Unterbäch VS, Elektrizitätswerk",CHE-115.977.571,Unterbäch VS,3944.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/522,EDSH Energiedienst Steg-Hohtenn AG,CHE-112.692.830,Steg VS,3940.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/581,"Munizipalgemeinde Eisten, Stromversorgung",CHE-113.886.762,Eisten,3922.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/790,Genossenschaft für die Stromversorgung Kalpetran GSK,CHE-103.665.722,Kalpetran,3922.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/539,EVN Energieversorgung Nikolai AG,CHE-112.348.953,St. Niklaus VS,3924.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/538,EVG Grächen AG,CHE-111.699.605,Grächen,3925.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/793,Elektrizitätswerk Randa AG,CHE-114.830.072,Randa,3928.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/341,"Gemeinde Saas Almagell, Stromversorgung",CHE-112.550.070,Saas-Almagell,3905.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/272,Elektrizitätsgenossenschaft Saas-Balen (EGB),CHE-102.258.998,Saas Balen,3908.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/404,"Gemeinde Saas-Fee, Elektrizitätsversorgung",CHE-113.525.494,Saas-Fee,3906.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/543,EVWR Energiedienste Visp - Westlich Raron AG,CHE-112.125.784,Visp,3930.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/405,Genossenschaft Elektrizitätsversorgung Saas-Grund,CHE-103.926.785,Saas-Grund,3910.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/469,"Gemeinde Stalden, Elektrizitätsversorgung",CHE-112.799.468,Stalden,3922.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/409,EDSR Energiedienste Staldenried AG,CHE-115.304.952,Staldenried,3933.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/472,"Gemeinde Täsch, Elektrizitätsversorgung",CHE-112.579.085,Täsch,3929.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/415,"Gemeinde Törbel, Elektrizitätsversorgung",CHE-112.577.181,Törbel,3923.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/795,Elektrizitätswerk-Genossenschaft Riedbach,CHE-104.111.314,Visperterminen,3932.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/281,Elektrizitätsgenossenschaft Zeneggen,CHE-104.177.891,Zeneggen,3934.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/484,EWZ Elektrizitätswerk Zermatt AG,CHE-102.485.991,Zermatt,3920.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/691,Eli10 SA,CHE-345.543.043,Bevaix,2022.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/697,"Commune de Peseux, Electricité",CHE-112.557.043,Peseux,2034.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/773,Viteos SA,CHE-113.989.623,Neuchâtel,2000.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/827,Société des Forces Electriques de la Goule (Les Brenets),,,
+https://energy.ld.admin.ch/elcom/electricityprice/operator/41,"Commune de Cornaux, Electricité",CHE-112.588.233,Cornaux NE,2087.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/45,Commune du Landeron,CHE-114.847.983,Le Landeron,2525.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/683,Commune de Saint-Blaise,CHE-114.847.919,St-Blaise,2072.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/722,Société électrique du Val-de-Travers S.A.,CHE-100.116.407,Couvet,2108.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/692,Services industriels de Genève,CHE-108.955.185,Le Lignon,1219.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/3,"Commune de Courchapoix, electricite",CHE-112.591.057,Courchapoix,2825.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/695,Services industriels de Delémont,CHE-108.956.641,Delémont 2,2800.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/684,"Commune de Develier, service éléctrique",CHE-114.921.349,Develier,2802.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/331,"Einwohnergemeinde Oberdiessbach, Elektrizitätsversorgung",CHE-100.628.535,Oberdiessbach,3672.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/465,Technische Betriebe Glarus Süd,CHE-116.387.219,Schwanden GL,8762.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/630,"L'Energie de Sion-Région SA, ESR",CHE-108.535.771,Sion,1950.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/825,Technische Betriebe Glarus Nord (TBGN),CHE-116.402.439,Näfels,8752.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/363,"Einwohnergemeinde Kallnach, Stromversorgung",CHE-112.610.097,Kallnach,3283.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/42,"Commune Mixte de Lamboing, Service Electricité",CHE-108.963.782,Prêles,2515.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/120,Gemeinde Brügglen SO,CHE-275.303.862,Brügglen,4582.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/571,Gemeinde Kyburg-Buchegg,CHE-115.826.713,Kyburg-Buchegg,4586.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/153,Einwohnergemeinde Lüsslingen,CHE-115.094.938,Lüsslingen,4574.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/602,Elektra Nennigkofen Genossenschaft,CHE-101.804.183,Nennigkofen,4574.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/34,"Beleuchtungskorporation Stromlieferungen, Schlatt-Gublen",CHE-115.441.810,Ennetbühl,9651.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/492,Elektro-Genossenschaft Ulisbach,CHE-102.280.242,Ulisbach,9631.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/61,Dorfkorporation Bronschhofen Strom und Wasser,CHE-108.956.397,Bronschhofen,9552.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/342,"Gemeinde Safiental, Stromversorgung",CHE-112.557.770,Safien Platz,7107.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/418,"Gemeinde Safiental, Stromversorgung Versam",CHE-108.957.675,Versam,7104.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/445,Societad Ovra electrica Lumbrein,CHE-313.588.113,Lumbrein,7148.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/302,Gemeinde Safiental,CHE-115.060.201,Safien Platz,7107.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/52,"Elektrizitä Ramosch, Gemeinde Valsot",CHE-113.522.082,Ramosch,7556.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/56,Gemeinde Tschlin,CHE-115.061.519,Tschlin,7559.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/391,Gemeinde Arosa,CHE-115.065.397,Arosa,7050.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/395,"Elektrizitätsversorgung Molinis, DS Elektrizität",CHE-115.096.021,Molinis,7056.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/402,"Gemeinde Peist, Stromverkauf",CHE-108.975.874,St. Peter,7028.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/277,Elektra Unterendingen AG,CHE-100.648.265,Unterendingen,5305.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/48,Cooperativa Elettrica di Faido (CEF),CHE-106.887.271,Faido,6760.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/694,SES Energies SA,CHE-154.941.051,Saint-Maurice,1890.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/38,Commune d'Auvernier,CHE-114.849.640,Auvernier,2012.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/39,Commune de Bôle,CHE-114.849.605,Bôle,2014.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/679,"Commune mixte de Haute-Sorne, Service électrique de Soulce",CHE-354.405.977,Bassecourt,2854.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/758,Technische Betriebe Wil,CHE-108.953.789,Wil SG,9500.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/159,Elektra-Genossenschaft Maugwil-Uerental-Boxloo-Weid in Liquidation,CHE-102.377.692,Bronschhofen,9552.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/520,Thurwerke AG,CHE-102.727.800,Wattwil,9630.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/35,Wasserversorgung Schmidberg,CHE-213.186.292,Ulisbach,9631.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/295,Gemeinde Albula/Alvra,CHE-261.007.541,Tiefencastel,7450.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/397,"Gemeinde Albula/Alvra, Elektrizitätswerk Mon",CHE-116.206.269,Mon,7458.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/301,Elektrizitätsversorgung der Gemeinde Stierva,,,
+https://energy.ld.admin.ch/elcom/electricityprice/operator/413,Gemeinde Tiefencastel,CHE-115.056.211,Tiefencastel,7450.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/287,Gemeinde Alvaneu,CHE-115.056.286,Alvaneu Dorf,7492.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/500,"Gemeinde Albula/Alvra, Stromversorgung, Brienz/Brinzauls",CHE-115.890.160,Brienz/Brinzauls GR,7084.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/412,"Gemeinde Surava, Elektroversorgung Surava",CHE-112.795.826,Surava,7472.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/369,Impianti elettrici Bivio società cooperativa,CHE-102.236.873,Bivio,7457.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/296,"Gemeinde Cunter, Stromversorgung",CHE-108.964.391,Cunter,7452.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/394,Gemeinde Marmorera,CHE-115.728.418,Sur,7456.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/398,Gemeinde Mulegns,CHE-115.728.364,Sur,7456.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/300,"Gemeinde Riom-Parsonz, Elektrizitätsversorgung",CHE-115.390.727,Riom,7463.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/461,"Gemeinde Salouf, Enerrgieversorgung",CHE-115.469.518,Salouf,7462.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/407,Gemeinde Savognin,CHE-115.057.328,Savognin,7460.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/573,Gemeindeverwaltung Sur,CHE-156.733.523,Sur,7456.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/414,"Gemeinde Tinizong-Rona, Elektrizität",CHE-114.833.550,Tinizong,7453.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/58,"Cumuen Dad Ardez, Energieverkauf",CHE-108.964.014,Ardez,7546.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/50,"Cumuen da Guarda, Elektrizitätsversorgung",CHE-113.512.729,Guarda,7545.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/51,"Gemeinde Lavin, Energieversorg",CHE-115.986.297,Lavin,7543.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/54,Cumün da Susch,CHE-115.065.121,Susch,7542.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/55,Cumuen da Tarasp,CHE-115.061.407,Tarasp,7553.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/49,"Cumuen da Ftan, Elektrizitätsversorgung",CHE-112.557.468,Ftan,7551.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/53,"Gemeinde Scuol, Abfallbeseitigung Sent",CHE-112.840.800,Sent,7554.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/502,"Gemeinde Untervaz, Elektroversorgung",CHE-115.256.945,Untervaz,7204.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/40,"Commune de Bussigny, Electricité",CHE-108.922.501,Bussigny,1030.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/842,Elektrogenossenschaft Trungen,CHE-108.370.576,Bronschhofen,9552.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/845,"Gemeinde Surses, Elektrizitätsversorgung",CHE-174.753.334,Tinizong,7453.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/589,Werke Horgen,CHE-444.636.464,Horgen,8810.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/389,EW Lindau AG,CHE-151.808.792,Winterberg ZH,8312.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/676,"Service de l'Electricité, Municipalité de Moutier",CHE-114.770.464,Moutier,2740.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/501,Elektroversorgung Mühlrüti,CHE-108.964.008,Mühlrüti,9613.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/441,"Gemeinde Hinterrhein, Elektrizitätswerk",CHE-113.583.965,Hinterrhein,7438.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/400,"Gemeinde Rheinwald, Elektrizitätsversorgung",CHE-463.751.309,Splügen,7435.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/823,Gemeinde Splügen,CHE-115.060.804,Splügen,7435.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/392,Gemeinde Maladers,CHE-115.065.664,Maladers,7026.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/682,Commune de Charrat,CHE-115.486.557,Charrat,1906.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/377,Elektrizitätswerk der Gemeinde Bergün Filisur,CHE-287.674.408,Filisur,7477.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/599,Genossenschaft ELEKTRA Fislisbach,CHE-102.033.896,Fislisbach,5442.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/529,"Politische Gemeinde Bürglen TG, Elektrizitätsversorgung",CHE-100.615.219,Bürglen TG,8575.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/696,"Commune de Paudex, Electricité",CHE-108.962.707,Paudex,1094.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/699,"Commune de Romanel-sur-Lausanne, électricité",CHE-112.544.460,Romanel-sur-Lausanne,1032.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/853,OIKEN SA,CHE-182.207.803,Sion,1950.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/678,"Commune de Martigny-Combe, Service électrique",CHE-115.249.678,Martigny-Croix,1921.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/704,"Commune de Cortaillod, Energie",CHE-112.587.481,Cortaillod,2016.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/629,Kraftwerke Hinterrhein AG,CHE-105.763.927,Thusis,7430.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/831,Axpo Power AG (Albula),CHE-105.781.196,Ort,0.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/194,"Dorfkorporation Rossrüti, Elektrizitäts- & Wasserversorgung",CHE-108.961.211,Rossrüti,9512.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/215,Elektrizitäts-Korporation Dingenhart,CHE-108.963.345,Frauenfeld,8500.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/493,Elektrokorporation Lutenwil,CHE-438.207.066,Nesslau,9650.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/639,Axpo Grid AG,CHE-295.075.747,Baden,5400.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/770,B-Valgrid SA,CHE-113.312.136,Martigny,1920.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/814,EKT Energie AG,CHE-113.394.269,Arbon,9320.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/711,SN Energie AG,CHE-105.961.551,Schwanden GL,8762.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/85,EKT AG,CHE-108.955.127,Arbon,9320.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/836,Romande Energie Commerce SA en liquidation,CHE-114.020.587,Morges,1110.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/647,Politische Gemeinde Filisur,CHE-115.056.978,Filisur,7477.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/490,Elektro-Genossenschaft Lütschbach und Umgebung in Liquidation,CHE-103.883.029,Eschenbach,8733.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/803,Valgrid SA,CHE-112.284.402,Sion,1950.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/521,naturenergie holding AG,CHE-105.949.219,Laufenburg,5080.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/299,Gemeinde St. Peter-Pagig,CHE-115.065.687,St. Peter,7028.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/841,Energia del Moesano SA,CHE-110.637.346,Roveredo GR,6535.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/283,Axpo Power AG (Misox),CHE-322.673.491,Ort,0.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/812,ewz Elektrizitätswerk der Stadt Zürich (Bergell),,,
+https://energy.ld.admin.ch/elcom/electricityprice/operator/828,Compagnie des Forces Motrices d'Orsières - FMO SA,CHE-101.493.901,Orsières,1937.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/830,Axpo Power AG (Wallis),CHE-313.577.523,Ort,0.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/30,Azienda elettrica ticinese,CHE-108.954.547,Monte Carasso,6513.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/46,CIMO Compagnie industrielle de Monthey SA,CHE-106.831.632,Monthey,1870.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/850,Elektrizitätsgenossenschaft Gehrau-Häusern,CHE-101.999.922,Wigoltingen,8556.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/901,Evolon AG,CHE-292.911.353,Lyss,3250.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/902,Energie Täsch AG (ETAG),CHE-144.926.972,Täsch,3929.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/900,Elektro- und Wasserkorporation Wartau EW Wartau,CHE-207.747.437,Azmoos,9478.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/903,LST Energie AG,CHE-228.489.784,Weinfelden,8570.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/904,Energiegenossenschaft Diemtigtal,CHE-429.785.708,Zwischenflüh,3756.0
+https://energy.ld.admin.ch/elcom/electricityprice/operator/905,Swissgrid AG,CHE-112.175.457,Aarau,5000.0

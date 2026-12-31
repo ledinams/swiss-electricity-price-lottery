@@ -1,0 +1,16 @@
+category,description,kwh_per_year
+C1,8'000 kWh/Jahr: Kleinstbetrieb' max. beanspruchte Leistung: 8 kW,8000
+C2,30'000 kWh/Jahr: Kleinbetrieb' max. beanspruchte Leistung: 15 kW,30000
+C3,150'000 kWh/Jahr: Mittlerer Betrieb' max. beanspruchte Leistung: 50 kW,150000
+C4,500'000 kWh/Jahr: Grosser Betrieb ' max. beanspruchte Leistung: 150 kW' Niederspannung,500000
+C5,500'000 kWh/Jahr: Grosser Betrieb' max. beanspruchte Leistung: 150 kW' Mittelspannung' eigene Transformatorenstation,500000
+C6,1'500'000 kWh/Jahr: Grosser Betrieb' max. beanspruchte Leistung: 400 kW' Mittelspannung' eigene Transformatorenstation,1500000
+C7,7'500'000 kWh/Jahr: Grosser Betrieb' max. beanspruchte Leistung: 1'630 kW' Mittelspannung' eigene Transformatorenstation,7500000
+H1,1'600 kWh/Jahr: 2-Zimmerwohnung mit Elektroherd,1600
+H2,2'500 kWh/Jahr: 4-Zimmerwohnung mit Elektroherd,2500
+H3,4'500 kWh/Jahr: 4-Zimmerwohnung mit Elektroherd und Elektroboiler,4500
+H4,4'500 kWh/Jahr: 5-Zimmerwohnung mit Elektroherd und Tumbler (ohne Elektroboiler),4500
+H5,7'500 kWh/Jahr: 5-Zimmer-Einfamilienhaus mit Elektroherd' Elektroboiler und Tumbler,7500
+H6,25'000 kWh/Jahr: 5-Zimmer-Einfamilienhaus mit Elektroherd' Elektroboiler' Tumbler und mit elektrischer Widerstandsheizung,25000
+H7,13'000 kWh/Jahr: 5-Zimmer-Einfamilienhaus mit Elektroherd' Elektroboiler' Tumbler' Wärmepumpe 5 kW zur Beheizung,13000
+H8,7'500 kWh/Jahr: Grosse' hoch elektrifizierte Eigentumswohnung,7500

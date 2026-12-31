@@ -1,0 +1,31 @@
+property,value
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type,https://cube.link/Observation
+https://cube.link/observedBy,https://register.ld.admin.ch/staatskalender/organization/20030954
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/period,2027
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/category,https://energy.ld.admin.ch/elcom/electricityprice/category/H4
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/total,26.198
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/charge,2.22
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/aidfee,2.3
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/energy,10.399
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/gridusage,10.413
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/product,https://energy.ld.admin.ch/elcom/electricityprice/product/standard
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/fixcosts,64.0
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/fixcostspercent,0.0
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/operator,https://energy.ld.admin.ch/elcom/electricityprice/operator/2
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/municipality,https://ld.admin.ch/municipality/5257
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/energybeforediscount,10.399
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/energydiscount,0.0
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/energyname,BT < 50 MWh
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/energypowerprice,0.0
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/energyworkingprice,10.399
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/energyfixcost,0.0
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/gridusagebeforediscount,10.413
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/gridusagediscount,0.0
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/gridusagename,BT < 50 MWh
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/gridpowerprice,0.0
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/gridworkingprice,8.44
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/meteringrate,0.867
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/annualmeteringcost,39.0
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/highestrate,
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/lowestrate,
+https://energy.ld.admin.ch/elcom/electricityprice/dimension/urltr,https://age-sa.ch/wp-content/uploads/2025/09/file-secondo-art-7b-OAEl.json

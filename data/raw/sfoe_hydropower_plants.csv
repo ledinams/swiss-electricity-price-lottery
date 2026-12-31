@@ -1,0 +1,724 @@
+id,name,location,lat,lon,type,status,production_kwh,in_operation_since
+207300,Moosbrunnen 1,Wiler bei Utzenstorf,47.15585058290415,7.544779448927813,Run-of-the-river,Operational,2600000,1889
+104500,Landquart 1,Landquart Fabriken,46.95932830903249,9.5798893446709,Run-of-the-river,Operational,3000000,1901
+104550,Landquart 2,Landquart Fabriken,46.95480249373534,9.56682981987251,Run-of-the-river,Operational,5000000,1988
+104800,Ragaz,Bad Ragaz,47.00009532676743,9.501152374098687,Run-of-the-river,Operational,800000,1892
+207600,Luterbach 1,Luterbach,47.20471860018408,7.579033355083027,Run-of-the-river,Operational,4700000,1876
+206900,Boezingen,Boezingen,47.15450919522697,7.266550257082963,Run-of-the-river,Operational,12300000,1876
+206950,Bruegg,Bruegg,47.11914637973855,7.258099281720941,Run-of-the-river,Operational,21320000,1995
+206975,Wannenfluh,Ruederswil,46.99689055996813,7.721286841263449,Run-of-the-river,Operational,1800000,1999
+206985,Gohlhaus,Gohlhusbruegg Luetzelflueh,47.00287715774778,7.692206658435612,Run-of-the-river,Operational,2200000,2016
+207000,Hagerhuesli,Baetterkinden,47.120958752060055,7.535486383275318,Run-of-the-river,Operational,2500000,1854
+207100,Baetterkinden,Baetterkinden,47.133004372399206,7.54407549103857,Run-of-the-river,Operational,2200000,1855
+207200,Utzenstorf,Utzenstorf,47.145865147102334,7.54607820834803,Run-of-the-river,Operational,1800000,1893
+104450,Taschinas,Seewis,46.98290087633658,9.645062458407692,Run-of-the-river,Operational,41000000,2011
+207400,Biberist Papierfabrik,Biberist,47.18352964512971,7.569109516206628,Run-of-the-river,Operational,2200000,1864
+207500,Emmenhof,Derendingen,47.19484686415375,7.582728884716899,Run-of-the-river,Operational,1950000,1863
+206750,Frinvillier,Frinvillier,47.168341148728295,7.253711649034083,Run-of-the-river,Operational,1550000,1869
+207650,Luterbach 2,Luterbach,47.21431198052815,7.5748077180444975,Run-of-the-river,Operational,1400000,1888
+207700,Flumenthal,Riedholz,47.22910739615379,7.589951155607339,Run-of-the-river,Operational,147000000,1970
+207800,Bannwil,Bannwil,47.22937309125694,7.732297742189375,Run-of-the-river,Operational,149260000,1970
+207900,Wynau,Oberwynau,47.25586557384544,7.7862259444028,Run-of-the-river,Operational,51000000,1996
+208000,Schwarzhaeusern,Schwarzhaeusern,47.25665202286561,7.784923118568666,Run-of-the-river,Operational,41000000,1923
+208100,Ruppoldingen,Boningen,47.312292046790745,7.877701644879099,Run-of-the-river,Operational,115000000,2000
+208200,Aarburg,Aarburg,47.31956239393473,7.902324159545955,Run-of-the-river,Operational,1400000,1889
+103700,Reichenau,Domat Ems,46.837734210767785,9.447330501461751,Run-of-the-river,Operational,106300000,1962
+106100,Lochmuehle,Untereggen,47.460326038721895,9.439797599700226,Run-of-the-river,Operational,2800000,1898
+106125,Morgental Abwasser,Steinach,47.50056711705936,9.427903804338236,Run-of-the-river,Operational,4000000,2014
+106200,Schaffhausen,Schaffhausen,47.69312488312886,8.63042693273567,Run-of-the-river,Operational,173750000,1964
+106400,Neuhausen,Neuhausen,47.67887064544153,8.615256558813247,Run-of-the-river,Operational,43810000,1951
+106500,Rheinau,Rheinau,47.6389107304336,8.601660650914072,Run-of-the-river,Operational,241700000,1956
+106600,Giessen,Nesslau unterer Giessenfall,47.217845708826374,9.20939207340274,Run-of-the-river,Operational,6430000,1896
+104150,Churwalden,Churwalden Baergliwaeg,46.775771558823,9.54567783878064,Run-of-the-river,Operational,1900000,2019
+103300,Tiefencastel West,Tiefencastel,46.66440215735461,9.562702963870365,Run-of-the-river,Operational,47130000,1949
+103400,Solis,Vaz Obervaz,46.68192260134972,9.52521248922408,Run-of-the-river,Operational,22900000,1920
+103500,Sils ewz,Sils im Domleschg,46.704082245809715,9.464068015823925,Run-of-the-river,Operational,116790000,1910
+208250,Duennern,Olten,47.34863892450005,7.898513724116173,Run-of-the-river,Operational,1600000,2015
+103800,Litzirueti,Litzirueti,46.8000498575297,9.705911469956874,Run-of-the-river,Operational,22600000,1969
+103850,Lueen Sagenbach,Lueen Tewald,46.82844331065011,9.606149413536842,Run-of-the-river,Operational,11000000,2013
+103900,Lueen Plessur Clasaurer,Lueen Tewald,46.82844331065011,9.606149413536842,Run-of-the-river,Operational,43280000,1914
+104000,Sand Plessur,Chur Sand,46.84043113060248,9.542504906113608,Run-of-the-river,Operational,47600000,1947
+104100,Sand Rabiusa,Chur Sand,46.84043113060248,9.542504906113608,Run-of-the-river,Operational,4450000,1892
+301900,Sahli Glattalp,Bisisthal Sahli,46.917619309535304,8.84549834534176,Run-of-the-river,Operational,16300000,1970
+104160,Grida,Churwalden,46.82834117433523,9.549112257042305,Run-of-the-river,Operational,1600000,2019
+104300,Schlappin,Klosters Dorf,46.88504850774664,9.87855739092762,Run-of-the-river,Operational,30800000,1928
+104400,Kueblis,Kueblis,46.91363221386326,9.782053201969548,Run-of-the-river,Operational,182600000,1922
+104425,Gadastaett Schaniela,St.Antoenien,46.94374714830072,9.800278687879208,Run-of-the-river,Operational,7400000,2019
+301300,Unterschaechen,Unterschaechen,46.86418462785099,8.765203169742174,Run-of-the-river,Operational,8150000,1962
+206600,Rondchatel,Pery Rondchatel,47.17103310380785,7.249745231054719,Run-of-the-river,Operational,14600000,1883
+301375,Schaechen,Schattdorf,46.86410936509627,8.637550764917558,Run-of-the-river,Operational,16400000,2020
+300875,Schattigmatt,Bristen,46.76655051884224,8.71087408007423,Run-of-the-river,Operational,14000000,2016
+300900,Amsteg,Amsteg,46.76704742379914,8.670481055818781,Run-of-the-river,Operational,443500000,1923
+300950,Amsteg Regulierzentrale,Amsteg,46.77507306854584,8.669577593954124,Run-of-the-river,Operational,6550000,1998
+300975,Erstfeldertal,Erstfeld Spaetach,46.81811121611767,8.640943337199536,Run-of-the-river,Operational,32000000,2020
+301000,Arniberg,Amsteg,46.7698920053988,8.666984609596879,Run-of-the-river,Operational,47220000,1910
+301050,Intschialp,Intschi,46.76998682028835,8.634318415584492,Run-of-the-river,Operational,600000,2024
+301100,Bocki 2,Erstfeld Ripshusen,46.84096428756068,8.632145041297349,Run-of-the-river,Operational,25500000,1963
+301200,Bocki 1,Erstfeld Ripshusen,46.84096428756068,8.632145041297349,Run-of-the-river,Operational,8200000,1931
+301250,Aesch,Unterschaechen,46.8652362993447,8.810286313994693,Run-of-the-river,Operational,1900000,1996
+206550,Sous les Roches,Sonceboz,47.18933687718905,7.184366302501213,Run-of-the-river,Operational,1800000,2005
+300850,Fellitobel,Gurtnellen,46.74026833418305,8.644874590528389,Run-of-the-river,Operational,4700000,2018
+301400,Buerglen Unterschaechen,Buerglen,46.87686028257867,8.664428240112956,Run-of-the-river,Operational,91700000,1967
+301500,Buerglen Loreto,Buerglen,46.87705815466701,8.664432748367268,Run-of-the-river,Operational,7700000,1895
+301525,Palanggenbach 1,Bodenwald Seedorf,46.877312870526666,8.608299662819974,Run-of-the-river,Operational,11500000,2023
+301550,Bannwald Altdorf,Altdorf,46.886828733058366,8.642348008962763,Run-of-the-river,Operational,990000,2002
+301600,Kleintal Isenthal,Isenthal,46.90983632450243,8.563205491917163,Run-of-the-river,Operational,4800000,1959
+301650,Seedorf Chuchibach,Seedorf,46.89920805366451,8.593406611807183,Run-of-the-river,Operational,1200000,2012
+301800,Sahli Ruosalp,Bisisthal Sahli,46.917619309535304,8.84549834534176,Run-of-the-river,Operational,19300000,1962
+302000,Bisisthal,Bisisthal,46.94648019104943,8.827835910870936,Run-of-the-river,Operational,54700000,1956
+300100,Hospental,Hospental,46.62056431610918,8.569044111606432,Run-of-the-river,Operational,6900000,1902
+205400,Les Clees,Les Clees,46.73123815013507,6.459865983539575,Run-of-the-river,Operational,97900000,1955
+208300,Goesgen,Niedergoesgen,47.36942563369424,7.9794541258606175,Run-of-the-river,Operational,303000000,1917
+208350,Schoenenwerd Dotierzentrale,Schoenenwerd,47.38446856464831,8.012185312624018,Run-of-the-river,Operational,5000000,2022
+205650,Moulinets sur lOrbe,Orbe,46.72096065156565,6.53222063901194,Run-of-the-river,Operational,4200000,2013
+204600,Oelberg,Fribourg Oelberg,46.80177006628507,7.167615053407643,Run-of-the-river,Operational,51700000,1910
+204800,Niederried,Niederried Radelfingen,47.00317266327168,7.241135140338801,Run-of-the-river,Operational,81200000,1963
+204900,Aarberg,Aarberg,47.03785288473175,7.271926679747349,Run-of-the-river,Operational,84430000,1968
+205000,Kallnach,Kallnach,47.02149950132041,7.228176959113193,Run-of-the-river,Operational,49250000,1913
+205100,Hagneck Dotierzentrale,Hagneck,47.06115629281871,7.178921861222276,Run-of-the-river,Operational,11000000,1900
+205150,Hagneck 2,Hagneck,47.060119418346254,7.17784754586108,Run-of-the-river,Operational,99000000,2015
+205300,La Jougnenaz,Vallorbe,46.72322813189522,6.396604551936056,Run-of-the-river,Operational,6000000,1955
+106000,Gstaldenbach,Heiden Hinterlochen,47.46215079908675,9.54772613461156,Run-of-the-river,Operational,2000000,1902
+205500,Montcherand,Montcherand,46.727283662162925,6.513053036180726,Run-of-the-river,Operational,54600000,1908
+205600,Le Chalet,Orbe,46.727726808821025,6.522242490569521,Run-of-the-river,Operational,9300000,1894
+208400,Aarau Stadt,Aarau,47.39478222459549,8.035874054413407,Run-of-the-river,Operational,101620000,1893
+205670,Gorges dArnon,Vuiteboeuf,46.80793820833441,6.546424617007236,Run-of-the-river,Operational,2290000,2022
+205850,St.Sulpice,St.Sulpice,46.91053281093734,6.557570483031927,Run-of-the-river,Operational,9000000,1988
+206100,Les Moyats,Brot Dessous,46.9529135872012,6.756573151942837,Run-of-the-river,Operational,7600000,1887
+206200,Combe Garot,Boudry Combe Garot,46.96262630274093,6.796551051242926,Run-of-the-river,Operational,22600000,1897
+206300,Usine du Chanet,Boudry,46.959259101219416,6.828885919554046,Run-of-the-river,Operational,24300000,1914
+206350,Boudry ,Boudry Tuiliere,46.95087731477503,6.84290590924357,Run-of-the-river,Operational,1650000,2014
+206530,La Serriere,Serrieres Neuchatel,46.98227845618439,6.904452277612165,Run-of-the-river,Operational,4400000,2016
+110100,Nenzlingen,Nenzlingen,47.44397366930647,7.550440276616411,Run-of-the-river,Operational,1100000,1942
+109500,Augst,Augst,47.536762901715335,7.709687947991841,Run-of-the-river,Operational,200000000,1912
+109600,Wyhlen,Grenzach Wyhlen,47.5387461519043,7.707705799512145,Run-of-the-river,Operational,200500000,1912
+109700,Birsfelden,Birsfelden,47.559861425616866,7.62636407192543,Run-of-the-river,Operational,569000000,1955
+109800,Moutier Gorges de Court,Gorges de Court,47.265063140058366,7.355250249571055,Run-of-the-river,Operational,5300000,1895
+109850,Choindez,Choindez,47.3222826425659,7.378440280796508,Run-of-the-river,Operational,3800000,1914
+106625,Nesslau Ijentalbach,Nesslau Schneit,47.221637802904304,9.184954642089924,Run-of-the-river,Operational,2500000,1909
+109900,Bassecourt,Chez Theurillat Bassecourt,47.331016416592696,7.23197671451723,Run-of-the-river,Operational,4000000,1920
+109915,Bellerive,Soyhieres,47.38450510530178,7.362967166204815,Run-of-the-river,Operational,2300000,1905
+109925,Juramill,Laufen,47.4105204078257,7.493000180940066,Run-of-the-river,Operational,1600000,1997
+109950,Laufen Wasserfall,Laufen,47.41970831825429,7.501252024472832,Run-of-the-river,Operational,2900000,1949
+110000,Obermatt Zwingen,Zwingen,47.437564248335285,7.525346079509084,Run-of-the-river,Operational,2300000,1913
+109450,Rheinfelden Dotierzentrale,Rheinfelden,47.57002358902462,7.809940134694118,Run-of-the-river,Operational,14000000,2011
+110200,Moos,Grellingen,47.438750323853746,7.581330433936922,Run-of-the-river,Operational,5200000,1945
+110300,Buettenen 2,Grellingen,47.44262657030073,7.595460036639393,Run-of-the-river,Operational,2150000,1864
+102400,Thusis,Thusis,46.690149128831386,9.442883572828352,Run-of-the-river,Operational,17400000,1968
+101650,Felsbach Karstwasser,Flims,46.83409100855006,9.317651979844548,Run-of-the-river,Operational,4400000,2011
+101700,Mulin,Trin Mulin,46.833287020239496,9.34014891882957,Run-of-the-river,Operational,5400000,1907
+101800,Pintrun,Trin,46.814858265725874,9.348830130921414,Run-of-the-river,Operational,30800000,1944
+102000,Ferrera 2,Ausserferrera,46.532918263727794,9.43419287489949,Run-of-the-river,Operational,2400000,1963
+102050,Nufenen Prascherbach,Nufenen,46.54305429114286,9.247951258810645,Run-of-the-river,Operational,1330000,2009
+102070,Spluegen Tambobach,Spluegen,46.5459209561889,9.309876127416327,Run-of-the-river,Operational,7200000,2012
+102075,Spluegen 2 Huescherabach,Spluegen,46.55122399725583,9.32113282951366,Run-of-the-river,Operational,6100000,2021
+201500,Meiringen 1,Meiringen,46.72875424980385,8.192037286161495,Run-of-the-river,Operational,5600000,1889
+201400,Meiringen 2,Meiringen Haselholz,46.73178225434082,8.196658704186607,Run-of-the-river,Operational,8000000,1950
+110450,Dornachbrugg,Dornach,47.48901898432764,7.607405621286543,Run-of-the-river,Operational,6940000,1996
+110490,Kembs Centrale de dotation 1,Barrage de Kembs,47.61947603184392,7.570307650425985,Run-of-the-river,Operational,20000000,1966
+110495,Kembs Centrale de dotation 2,Barrage de Kembs,47.61902537904996,7.57117114605304,Run-of-the-river,Operational,40000000,2016
+110500,Kembs,Kembs Loechle,47.65495644113996,7.519415370847783,Run-of-the-river,Operational,855000000,1932
+200150,Grimsel Nollen,Grimsel Spitelnollen,46.57172967258517,8.331425849572858,Run-of-the-river,Operational,5000000,2017
+200740,Lochmedli Hostetbach,Guttannen Blatti,46.66553007369202,8.291774166259607,Run-of-the-river,Operational,3700000,2016
+200750,Innertkirchen 3,Innertkirchen Urbach,46.69673338286218,8.23120731946806,Run-of-the-river,Operational,13100000,2016
+201200,Hopflauenen Leimboden,Hopflauenen,46.71511391506159,8.277516461672791,Run-of-the-river,Operational,22500000,1967
+110400,Buettenen 1,Grellingen,47.442835213981986,7.594134889349969,Run-of-the-river,Operational,2700000,1861
+102080,Sufers Dotierzentrale,Sufers,46.56751716539842,9.379627819410418,Run-of-the-river,Operational,1500000,1990
+201510,Reutiberg 2,Meiringen,46.7289328555155,8.192236018020315,Run-of-the-river,Operational,1200000,2021
+201700,Schattenhalb 1plus,Schattenhalb,46.719832238329744,8.184901692056297,Run-of-the-river,Operational,6700000,1907
+201750,Schattenhalb 3,Schattenhalb,46.71949581034294,8.184072983106715,Run-of-the-river,Operational,48600000,2010
+201800,Giessbach,Brienz,46.734959896189935,8.01988704364598,Run-of-the-river,Operational,4500000,1949
+202000,Luetschental,Luetschental,46.63732883665688,7.954503745944497,Run-of-the-river,Operational,62400000,1908
+202100,Stechelberg,Lauterbrunnen Stechelberg,46.54458363703621,7.899749286324475,Run-of-the-river,Operational,21700000,1905
+109860,Blanches Fontaines,Blanches Fontaine Undervelier ,47.294838937327775,7.221276455417353,Run-of-the-river,Operational,1530000,1897
+109300,Ryburg Schwoerstadt,Schwoerstadt,47.5863237243366,7.833437360509559,Run-of-the-river,Operational,700000000,1931
+109310,Ryburg Lockstromzentrale,Schwoerstadt,47.587401136456506,7.833977115445077,Run-of-the-river,Operational,2000000,2014
+109400,Rheinfelden,Rheinfelden,47.56885364896141,7.812975194547952,Run-of-the-river,Operational,600000000,1898
+105000,Grossbach,Wangs Gaschiels,47.0262391296263,9.442547759698858,Run-of-the-river,Operational,3800000,1950
+100800,Ladral,Waltensburg,46.77063345225764,9.11632239793095,Run-of-the-river,Operational,15530000,1973
+100900,Ilanz 1,Ilanz,46.774764262551905,9.195225064997334,Run-of-the-river,Operational,137200000,1990
+101400,Realta Rabiusa,Rothenbrunnen,46.76491188684941,9.417902572432723,Run-of-the-river,Operational,33000000,1949
+101450,Lunschania,St.Martin,46.660105076349794,9.188280663481809,Run-of-the-river,Operational,2010000,1996
+101500,Bargaus,Sagogn,46.79314608624199,9.27364461002274,Run-of-the-river,Operational,13700000,1963
+101550,Segnas,Flims,46.83848666194035,9.26518579447899,Run-of-the-river,Operational,11070000,2012
+101560,Platt Alva,Flims,46.83848666194035,9.26518579447899,Run-of-the-river,Operational,1900000,2012
+101570,Tarschlims,Flims,46.83848666194035,9.26518579447899,Run-of-the-river,Operational,2200000,2013
+105700,Lienz,Lienz,47.275175251932886,9.525398416370937,Run-of-the-river,Operational,1450000,1906
+104900,Valeis,Vilters,47.02308864410517,9.447759064393177,Run-of-the-river,Operational,5300000,1982
+103150,Nandro,Riom Parsonz,46.56815259765853,9.570274911756586,Run-of-the-river,Operational,5710000,2011
+105100,Sevelen,Sevelen,47.12090411154288,9.483001365157223,Run-of-the-river,Operational,4650000,1897
+105150,Vorderberg,Buchs Waldrand,47.14891372907539,9.445770440348,Run-of-the-river,Operational,2590000,1987
+105200,Tobelaeckerli,Buchs Aspenhoelzli,47.15617799937417,9.464576112233487,Run-of-the-river,Operational,1200000,1903
+105300,Altendorf Buchs,Buchs Altendorf,47.15694403073831,9.467058662160891,Run-of-the-river,Operational,11810000,1928
+105400,Bannwald Grabs,Grabs Bannwald,47.1726281614169,9.416892951398296,Run-of-the-river,Operational,1500000,1959
+105500,Loechli,Grabs Loechli,47.17572758579034,9.43020313247924,Run-of-the-river,Operational,3510000,1899
+105600,Strick,Sennwald,47.26157665382914,9.496053575170055,Run-of-the-river,Operational,5200000,1912
+104850,Industrie,Jenins,46.99317852586454,9.55480600826346,Run-of-the-river,Operational,2730000,1997
+105800,Blatten Kanal,Blatten Oberriet ,47.30770091934227,9.567282970549757,Run-of-the-river,Operational,1460000,1906
+105900,Montlingen,Montlingen,47.339241092723015,9.57926405270048,Run-of-the-river,Operational,1540000,1906
+103110,Adont,Salouf Burvagn,46.62272125676106,9.584679019051723,Run-of-the-river,Operational,10200000,2022
+102200,Baerenburg Dotierzentrale,Andeer,46.5902008009555,9.42144008940203,Run-of-the-river,Operational,3900000,1968
+101600,Stenna Flembach,Flims,46.83375735507594,9.282895709719288,Run-of-the-river,Operational,8000000,1904
+102500,Preda,Berguen,46.587908646737255,9.777555394158636,Run-of-the-river,Operational,4800000,1903
+102600,Frauenkirch,Davos Frauenkirch,46.76882390042969,9.805591724075304,Run-of-the-river,Operational,4320000,1894
+102700,Glaris,Davos Glaris,46.73609353531878,9.77586814425729,Run-of-the-river,Operational,7360000,1899
+102800,Filisur,Filisur,46.66989246953814,9.68920212594951,Run-of-the-river,Operational,289800000,1967
+102900,Tiefencastel ALK,Tiefencastel,46.6608471009655,9.579554564841654,Run-of-the-river,Operational,104400000,1989
+103000,Stalvedro Julia,Bivio,46.479611007051915,9.645212381946768,Run-of-the-river,Operational,3300000,1936
+103025,Marmorera Dotierzentrale,Surses Marmorera,46.511607263955185,9.63105729815748,Run-of-the-river,Operational,1340000,2020
+103050,Mulegn Tinizong,Tinizong Rona,46.57697940037888,9.622040591384309,Run-of-the-river,Operational,20600000,2016
+208500,Ruechlig,Aarau,47.39974615900813,8.049839240597873,Run-of-the-river,Operational,47000000,1929
+100700,Mutteins,Tavanasa,46.75806267282961,9.071745713991028,Run-of-the-river,Operational,55580000,1960
+100125,Curnera Druckminderer,Schiebekammer Curnera,46.63536502867469,8.715348111787794,Run-of-the-river,Operational,10000000,2021
+100150,Val Strem,Sedrun,46.67478042819562,8.764144760595018,Run-of-the-river,Operational,6000000,1945
+100250,Sedrun 2,Sedrun,46.673970386068746,8.765719484008848,Run-of-the-river,Operational,2900000,1968
+100400,Russein,Sumvitg,46.720282348405966,8.898567830920516,Run-of-the-river,Operational,66800000,1947
+100500,Ferrera Trun,Trun,46.743505520833715,8.986493116413666,Run-of-the-river,Operational,18510000,1933
+100550,Trun,Trun,46.743505520833715,8.986493116413666,Run-of-the-river,Operational,4000000,1903
+100575,Casut Dardin,Dardin Casut,46.75738213392114,9.04999286294428,Run-of-the-river,Operational,1630000,2008
+100600,Tavanasa AHSAG,Tavanasa,46.754746875530145,9.070820531844754,Run-of-the-river,Operational,22840000,1946
+100625,St.Joseph,Obersaxen,46.74825415256921,9.071841314576844,Run-of-the-river,Operational,12500000,2017
+504800,Ferpecle Centrale de pompage,Ferpecle,46.059675394184616,7.546827299991072,Reservoir,Operational,0,1964
+504950,Bieudron,Riddes,46.18225359143082,7.253114392481599,Reservoir,Operational,2103100000,1999
+104700,Sarelli,Bad Ragaz,46.97719936437135,9.538557108418862,Reservoir,Operational,179800000,1978
+503700,St.Leonard,St.Leonard Mangol,46.26058819579077,7.444740007628532,Reservoir,Operational,99000000,1956
+403000,Merlen,Murgtal Merlen,47.072911011784726,9.197715223339827,Reservoir,Operational,2400000,1950
+504300,Cleuson Centrale de pompage,Siviez Cleuson,46.11272953459701,7.32185153363858,Reservoir,Operational,0,1950
+203600,Innergsteig,Innergsteig,46.37642662170026,7.277999329009709,Reservoir,Operational,38600000,1966
+401500,Schwanden Niederenbach,Schwanden,46.99572919397104,9.087130537409909,Reservoir,Operational,39600000,1931
+509000,Vouvry,Vouvry,46.3361249544506,6.88148062665094,Reservoir,Operational,6700000,1902
+504600,Stafel Centrale de pompage,Stafel,46.004772145790255,7.678103459736278,Reservoir,Operational,0,1961
+508700,Diablerets,Les Diablerets,46.353064596831025,7.154649923420312,Reservoir,Operational,14900000,1957
+506800,Chatelard Vallorcine,Vallorcine,46.05070526507571,6.948894185073136,Reservoir,Operational,427000000,1978
+700200,Bernina Centrale di pomp.,Poschiavo Bernina,46.40754189127942,10.019587811349826,Reservoir,Operational,0,1923
+401900,Am Loentsch,Netstal,47.05696789583153,9.048755380999316,Reservoir,Operational,119100000,1908
+504900,Arolla Centrale de pompage,Arolla,46.01356200744244,7.483835949764877,Reservoir,Operational,0,1963
+500100,Altstafel,Ulrichen Altstafel,46.4681746318794,8.369522786931961,Reservoir,Operational,21450000,1967
+505000,Fionnay GD,Fionnay,46.03609130000529,7.301234910982268,Reservoir,Operational,267600000,1957
+505100,Nendaz,Riddes,46.181550652135854,7.25233976745965,Reservoir,Operational,332500000,1960
+505300,Fionnay Mauvoisin,Fionnay,46.03032452836853,7.308184687075545,Reservoir,Operational,295000000,1958
+107400,Wasserauen,Raessenaueli,47.28070453663375,9.421163172049216,Reservoir,Operational,7000000,1905
+507700,Clusanfe Centrale de pompage,Clusanfe,46.13500120639888,6.8861280758301495,Reservoir,Operational,0,1950
+507600,Gietroz du Fond Centrale de pompage,Gietroz du Fond,46.13970047337691,6.881356930194996,Reservoir,Operational,0,1965
+507500,Mieville,Vernayaz Mieville,46.14619316200658,7.027176522950272,Reservoir,Operational,118400000,1950
+200900,Fuhren Gental,Untere Fuhren,46.72719158925883,8.333696728949104,Reservoir,Operational,16700000,1961
+303700,Unteraa Lungerersee,Giswil,46.822302325676,8.173988765690165,Reservoir,Operational,72000000,1921
+201000,Fuhren Pumpzentrale,Untere Fuhren,46.727235024726674,8.333893685830724,Reservoir,Operational,0,1961
+701200,Loebbia Murtaira Pumpzentrale,Murtaira,46.36859021799734,9.67628173469518,Reservoir,Operational,0,1963
+701100,Loebbia Forno Pumpzentrale,Casaccia,46.37495271282057,9.658900375947104,Reservoir,Operational,0,1960
+701000,Loebbia Maira Pumpzentrale,Casaccia,46.37495271282057,9.658900375947104,Reservoir,Operational,0,1967
+303800,Hugschwendi,Kerns Stoeckalp,46.79964680522504,8.281452092910584,Reservoir,Operational,37700000,1960
+303300,Oberrickenbach,Oberrickenbach,46.88030423127727,8.421259441022245,Reservoir,Operational,14200000,1937
+201300,Innertkirchen 2,Innertkirchen,46.708553982596975,8.226018967822194,Reservoir,Operational,149300000,1967
+101300,Rothenbrunnen KWZ,Rothenbrunnen,46.766117258239056,9.418444458429466,Reservoir,Operational,326600000,1958
+700100,Palue,Poschiavo Alpe Palue,46.37249554526501,10.028973969183856,Reservoir,Operational,14000000,1927
+505400,Riddes,Riddes Econe,46.15744370413133,7.209264617788678,Reservoir,Operational,714000000,1956
+700800,Loebbia Albigna,Casaccia,46.37495271282057,9.658900375947104,Reservoir,Operational,120660000,1959
+200800,Innertkirchen 1 und 1a,Innertkirchen,46.70108801065306,8.238855261025975,Reservoir,Operational,767800000,1943
+101100,Seekraftwerk Zervreila,Vals Zervreila,46.57895008891251,9.119315051289789,Reservoir,Operational,24300000,1958
+700600,Campocologno 2,Campocologno,46.230792693377154,10.145220060079724,Reservoir,Operational,5000000,1950
+700500,Campocologno 1,Campocologno,46.232188392113265,10.143694131296725,Reservoir,Operational,183000000,1907
+101000,Ilanz 2,Ilanz,46.77478761658567,9.195461561863835,Reservoir,Operational,139600000,1992
+501375,Ganterbruecke,Ried Brig,46.297680045302485,8.060862904489918,Reservoir,Operational,22200000,1990
+700400,Robbia,San Carlo Poschiavo,46.348428631065474,10.061398528811033,Reservoir,Operational,120000000,1910
+700300,Cavaglia,Poschiavo Cavaglia,46.368097378852575,10.036305349959822,Reservoir,Operational,23000000,1927
+302800,Engelberg Truebsee,Engelberg,46.81650094404526,8.391921510452818,Reservoir,Operational,18800000,1967
+501600,Zermeiggern Pumpzentrale,Saas Almagell,46.084065153116896,7.95750348353944,Mixed pumped-storage,Operational,0,1987
+205200,La Dernier,La Dernier,46.70203159432828,6.350304542053242,Reservoir,Operational,32650000,1903
+503400,Navisence,Chippis,46.28156926271037,7.546746184320386,Reservoir,Operational,298700000,1908
+503500,Croix,Croix Ayent,46.30792312486905,7.434489820350752,Reservoir,Operational,146500000,1957
+502600,Oberems Argessa,Oberems,46.283252473318655,7.688797212400128,Mixed pumped-storage,Operational,15400000,1926
+800800,Ova Spin,Zernez,46.678201383741936,10.144249635425048,Mixed pumped-storage,Operational,88900000,1970
+404100,Rempen,Vorderthal Rempen,47.13837366915956,8.897576840565584,Mixed pumped-storage,Operational,67000000,1926
+404400,Etzelwerk Altendorf,Altendorf,47.194357741285245,8.811284385554785,Mixed pumped-storage,Operational,240800000,1937
+506850,Nant de Drance,Finhaut,46.06607734557696,6.901301333006192,Mixed pumped-storage,Operational,11290000,2022
+506700,Chatelard Barberine 1+2,Le Chatelard,46.06182958717289,6.958550525739924,Mixed pumped-storage,Operational,135410000,1923
+501500,Zermeiggern,Saas Almagell,46.08231551914579,7.956517330041142,Mixed pumped-storage,Operational,133400000,1966
+501350,Bortelalp,Ried Brig,46.293451659993806,8.088158353297061,Mixed pumped-storage,Operational,5160000,1990
+103200,Tiefencastel Ost ,Tiefencastel,46.66440215735461,9.562702963870365,Reservoir,Operational,150640000,1970
+504700,ZMutt Centrale de pompage et turbinage,ZMutt,46.00699635227608,7.712683968353576,Mixed pumped-storage,Operational,3500000,1965
+509100,Veytaux ,Veytaux Chillon,46.41021707421533,6.9316992971984215,Mixed pumped-storage,Operational,162500000,1972
+101900,Ferrera 1,Ausserferrera,46.532918263727794,9.43419287489949,Mixed pumped-storage,Operational,304000000,1962
+104600,Mapragg,Vadura,46.94835184347423,9.4812686837613,Mixed pumped-storage,Operational,176600000,1977
+200600,Handeck 3 Isogyre,Handegg,46.61462300907323,8.304665940066611,Mixed pumped-storage,Operational,24000000,1976
+503200,Mottec,Ayer Mottec,46.15303672984266,7.619987908052731,Mixed pumped-storage,Operational,137050000,1958
+400050,Limmern,Linthal Ochsenstafel,46.8474871419212,9.011422313432986,Mixed pumped-storage,Operational,7470000,2016
+602500,Robiei,Robiei,46.44568153095463,8.510541380799522,Mixed pumped-storage,Operational,39190000,1968
+602400,Peccia Sambuco,Piano di Peccia,46.41548245982648,8.61214650641396,Mixed pumped-storage,Operational,79900000,1955
+502700,Meretschi Pumpzentrale,Oberems Meretschialp,46.26103813538646,7.655817752143449,Mixed pumped-storage,Operational,0,1926
+404200,Siebnen,Siebnen,47.17162854131581,8.900066878779612,Reservoir,Operational,57000000,1926
+507300,La Batiaz,Martigny,46.109953301999845,7.06158253793157,Reservoir,Operational,435000000,1978
+506900,Triege Centrale de pompage,Salvan Alpage de Barberine,46.08585641020884,6.9179772959211805,Reservoir,Operational,0,1978
+507200,Vernayaz CFF,Vernayaz,46.133511436831995,7.035230124560433,Reservoir,Operational,215900000,1927
+507100,Vallorcine Centrale de pompage,Vallorcine,46.05070526507571,6.948894185073136,Reservoir,Operational,0,1978
+502800,Turtmann,Turtmann Muellacheren,46.29540275164626,7.685997843257191,Reservoir,Operational,80100000,1925
+601200,Olivone,Olivone,46.53907620473817,8.949185355558281,Reservoir,Operational,206600000,1962
+103600,Rothenbrunnen ewz,Rothenbrunnen,46.77384434716762,9.4211775162856,Reservoir,Operational,185660000,1976
+204700,Schiffenen,Schiffenen,46.88259023163766,7.19396985502877,Reservoir,Operational,129850000,1964
+601300,Biasca,Biasca,46.33500151818385,8.983052121591875,Reservoir,Operational,630700000,1959
+400200,Tierfehd Limmern,Linthal Tierfehd,46.87611584244302,8.987028832164826,Reservoir,Operational,395470000,1964
+701400,Castasegna,Castasegna,46.33565886772793,9.515861410646115,Reservoir,Operational,266660000,1959
+400400,Linthal Limmern,Linthal,46.91571566298147,8.988064505260045,Reservoir,Operational,62700000,1964
+600600,Tremorgio,Rodi Fiesso,46.490211932516566,8.736703731256531,Reservoir,Operational,6800000,1925
+503300,Vissoie,Ayer Vissoie,46.20993814613164,7.585969312968283,Reservoir,Operational,213000000,1958
+601400,Spina Isola,Mesocco Spina,46.43108860418656,9.206502573929065,Reservoir,Operational,62800000,1962
+600400,Ritom,Piotta,46.51725726101149,8.675317048376264,Reservoir,Operational,160000000,1920
+104200,Klosters,Klosters,46.8610456265446,9.89582422583069,Reservoir,Operational,27000000,1925
+600200,Tremola Sella Centrale di pomp.,Cap dei Morti,46.55225835379217,8.572207981958575,Reservoir,Operational,0,1947
+600100,Airolo Lucendro,Airolo,46.52635208561292,8.59770849282785,Reservoir,Operational,102300000,1947
+600050,Sella,Motti della Bolla,46.552464244188144,8.586661386511745,Reservoir,Operational,2900000,1991
+202600,Klusi,Erlenbach,46.66389901666821,7.548263158477416,Reservoir,Operational,3800000,1946
+204500,Maigrauge Centrale de dotation,Fribourg Maigrauge,46.79873454196094,7.165914413901837,Run-of-the-river,Operational,4000000,1870
+203750,Gerignoz La Pontia,Gerignoz Chateau dOex,46.47295828753196,7.16529479306058,Run-of-the-river,Operational,2350000,1996
+203700,Gsteig,Gsteig bei Gstaad,46.38522857928346,7.268613731424789,Run-of-the-river,Operational,2550000,1948
+203650,Lauenen Louibach,Lauenen bei Gstaad,46.42415382169884,7.318313428483498,Run-of-the-river,Operational,3200000,2014
+203500,Muehleberg,Buttenried,46.96914798978694,7.284493443543578,Run-of-the-river,Operational,159800000,1920
+203400,Felsenau,Felsenau Bern,46.96856036487311,7.438947480719257,Run-of-the-river,Operational,73000000,1909
+203350,Engehalde Dotierzentrale,Engehalde Bern,46.96557387914189,7.444347919241587,Run-of-the-river,Operational,2600000,1998
+203300,Matte,Matte Bern,46.94650297282123,7.4565617769841,Run-of-the-river,Operational,6800000,1891
+203200,Blumenstein,Blumenstein,46.72716598517769,7.512246320125999,Run-of-the-river,Operational,3400000,1918
+203100,Thun Eidg,Thun Uttigenstrasse,46.76148900722485,7.6148782566088595,Run-of-the-river,Operational,2000000,1901
+203000,Aarewerk94,Thun,46.761678409168795,7.620324302518431,Run-of-the-river,Operational,8400000,1917
+202900,Aarewerk62,Thun,46.761694840430216,7.621306106170125,Run-of-the-river,Operational,32040000,1962
+203775,Aux Plans groupe Eau Froide,LEtivaz,46.42225143427185,7.1479774050854425,Run-of-the-river,Operational,1400000,2022
+202800,Simmenfluh,Simmenfluh Wimmis,46.672744724661534,7.623006046017111,Run-of-the-river,Operational,45500000,1962
+202700,Erlenbach,Erlenbach,46.65688264689654,7.548118386979393,Run-of-the-river,Operational,54400000,1959
+202400,Kandergrund,Inner Kandergrund,46.542892121178234,7.659330217849142,Run-of-the-river,Operational,98950000,1911
+202425,Engstligenalp,Adelboden Engstligenalp,46.44916068912238,7.56175795239467,Run-of-the-river,Operational,2000000,1937
+202430,Spiggenbach,Reichenbach Losplatte,46.57689553109251,7.734804882650805,Run-of-the-river,Operational,10000000,2017
+202560,Weissenburg,Weissenburg,46.66704266264164,7.464248712904122,Run-of-the-river,Operational,2060000,1898
+202550,Laubeggfall,Boltigen Garstatt,46.58937916035346,7.377951517634134,Run-of-the-river,Operational,12700000,2016
+202440,Augand,Spiez,46.67496851721633,7.666859945088584,Run-of-the-river,Operational,35100000,2023
+202450,Moosweid,Adelboden,46.49610060642378,7.576843494374822,Run-of-the-river,Operational,1800000,1903
+202530,Simelemoos,St.Stephan,46.50468767260632,7.403400032117039,Run-of-the-river,Operational,1450000,2016
+300200,Realp 1,Lochberg Realp,46.59945026637624,8.501737768989633,Run-of-the-river,Operational,4000000,1914
+208560,Ruechlig Dotierzentrale,Aarau,47.3991039590295,8.052216351156524,Run-of-the-river,Operational,6700000,2014
+208600,Rupperswil Auenstein,Auenstein,47.41179715453535,8.114771261154667,Run-of-the-river,Operational,204750000,1945
+208650,Rupperswil Dotierzentrale,Rupperswil,47.41075689063038,8.114241311331307,Run-of-the-river,Operational,10600000,1945
+208700,Niederlenz,Niederlenz,47.39918901994273,8.176210939545735,Run-of-the-river,Operational,1500000,1943
+208750,Wildegg Brugg Dotierzentrale,Schinznach Dorf,47.451440562848255,8.163011429085973,Run-of-the-river,Operational,3500000,1953
+208800,Wildegg Brugg,Villnachern,47.46884650931916,8.16988060239053,Run-of-the-river,Operational,289500000,1953
+208850,Beznau Wehrkraftwerk,Doettingen,47.55005146877799,8.226794722827218,Run-of-the-river,Operational,36350000,2001
+208900,Beznau,Doettingen,47.557805617815845,8.237140701305467,Run-of-the-river,Operational,112770000,1902
+209000,Klingnau,Gippingen,47.594579591767754,8.225727203916577,Run-of-the-river,Operational,203300000,1935
+206800,Taubenloch,Biel Boezingen,47.16070813400347,7.261650769566376,Run-of-the-river,Operational,2000000,1896
+202520,Fermelbach,St.Stephan Matten,46.49447267556799,7.419623409704878,Run-of-the-river,Operational,9000000,2016
+300250,Realp 2,Geren Realp,46.58807226207779,8.495681228416997,Run-of-the-river,Operational,9500000,2017
+300300,Oberalp,Andermatt,46.63295850525782,8.606785964807667,Run-of-the-river,Operational,10100000,1961
+300500,Goeschenen Andermatt,Goeschenen,46.66736335039094,8.585313584105524,Run-of-the-river,Operational,126000000,1961
+300600,Goeschenen Unterdorf,Goeschenen,46.667691622730985,8.584876222314277,Run-of-the-river,Operational,5800000,1969
+300700,Wassen Pfaffensprung,Wassen Pfaffensprung,46.71560195405473,8.610144501756288,Run-of-the-river,Operational,290000000,1949
+300750,Amsteg Dotierzentrale,Wassen Pfaffensprung,46.715142826303484,8.611050142704677,Run-of-the-river,Operational,3300000,1998
+300800,Gurtnellen,Gurtnellen,46.725768017931514,8.618868986954638,Run-of-the-river,Operational,38800000,1900
+300825,Staeubenwald,Gurtnellen,46.72818162536119,8.620360948142837,Run-of-the-river,Operational,1000000,2007
+202350,Kandersteg Dorf,Kandersteg Dorf,46.495974511869086,7.675461069503592,Run-of-the-river,Operational,5060000,1996
+203800,Montbovon,Montbovon,46.48795295031323,7.048316377771338,Run-of-the-river,Operational,74120000,1896
+602800,Verbano 1,Brissago,46.13185425394612,8.716567545093685,Reservoir,Operational,346300000,1953
+501800,Stalden KWM,Stalden,46.2302037880007,7.868936224161861,Reservoir,Operational,518400000,1965
+200500,Handeck 2 und 2a ,Handegg,46.614702805491035,8.303635862607308,Reservoir,Operational,328500000,1950
+200400,Handeck 1,Handegg,46.61683179720355,8.3075866089564,Reservoir,Operational,116620000,1932
+102100,Baerenburg,Andeer,46.58995799782945,9.421431185437635,Reservoir,Operational,475000000,1962
+200300,Grimsel 1 Grimselsee,Grimsel Sommerloch,46.575338570854825,8.333533554799134,Reservoir,Operational,47000000,1974
+100200,Sedrun 1,Sedrun,46.67005014697509,8.768603020945047,Reservoir,Operational,258400000,1968
+801100,Martina,Martina,46.88155424158139,10.464696262178828,Reservoir,Operational,281500000,1994
+200200,Grimsel 1 Oberaarsee,Grimsel Sommerloch,46.575338570854825,8.333533554799134,Reservoir,Operational,72000000,1954
+201900,Isch,Grindelwald,46.62642032100665,8.050241814829727,Reservoir,Operational,6100000,1960
+602900,Verbano 2,Brissago,46.132177225480994,8.717442126613015,Reservoir,Operational,160400000,1973
+204400,Hauterive,Hauterive,46.76886049300401,7.127314514385516,Reservoir,Operational,211600000,1902
+602700,Cavergno,Cavergno,46.35407825254692,8.593968042329555,Reservoir,Operational,376400000,1955
+100300,Tavanasa KVR,Tavanasa,46.75103732363704,9.04692341286451,Reservoir,Operational,563400000,1962
+801000,Pradella,Scuol,46.80458076046219,10.333690496270764,Reservoir,Operational,969300000,1970
+602600,Bavona,San Carlo,46.41035426010987,8.537612329697858,Reservoir,Operational,316500000,1966
+602200,Gordola,Gordola Verzasca,46.19421727288053,8.849100605459629,Reservoir,Operational,215440000,1965
+300400,Goeschenen Goescheneralp,Goeschenen,46.66728634216914,8.584919895758388,Reservoir,Operational,293300000,1962
+101200,Safien Platz,Safien Platz,46.677744073608125,9.315857439919997,Reservoir,Operational,159800000,1957
+501200,Bitsch Biel,Bitsch Biel,46.33364666543091,8.007598520865498,Reservoir,Operational,563500000,1969
+201100,Hopflauenen Trift,Hopflauenen,46.71511391506159,8.277516461672791,Reservoir,Operational,222300000,1967
+303650,Unteraa Melchaa,Giswil,46.821608618358056,8.174149665356863,Reservoir,Operational,30000000,2013
+202300,Kandersteg Zilfuri,Kandersteg Zilfuri,46.49563398187847,7.691598410882157,Run-of-the-river,Operational,8680000,1903
+202475,Engstlige,Adelboden,46.506888074583955,7.582733606805546,Run-of-the-river,Operational,5000000,1996
+202500,Spiez,Laengmad am Thunersee,46.6966515391234,7.664950947615481,Run-of-the-river,Operational,104640000,1899
+203950,Sainte Anne,Grandvillard,46.53505117999581,7.0886066830246275,Run-of-the-river,Operational,6900000,1999
+202150,Kammri,Wilderswil,46.65762154187544,7.85344402295588,Run-of-the-river,Operational,4000000,1998
+202200,Interlaken Kanal,Interlaken,46.682641484303645,7.850106776104241,Run-of-the-river,Operational,7000000,1894
+202275,Interlaken Dotierzentrale,Unterseen,46.68202353657839,7.846834375461507,Run-of-the-river,Operational,1200000,1996
+204100,Charmey Le Perre,Charmey,46.61458604535911,7.161756009903727,Run-of-the-river,Operational,18900000,1893
+204200,Broc,Broc,46.60956038847042,7.109007821009764,Run-of-the-river,Operational,60100000,1921
+202290,Kandersteg Alpbach,Kandersteg Eggeschwand,46.47615019952503,7.661025599305779,Run-of-the-river,Operational,10490000,2009
+204050,Charmey La Tzintre,Charmey,46.61183341002273,7.176912472802664,Run-of-the-river,Operational,3500000,2012
+405210,Dietikon Dotierzentrale,Dietikon,47.40727489574726,8.408851369183346,Run-of-the-river,Operational,3600000,2019
+204300,Rossens Centrale de dotation 1,Rossens,46.71790418090832,7.11243747554025,Run-of-the-river,Operational,1630000,1976
+204350,Rossens Centrale de dotation 2,Rossens,46.71790418090832,7.11243747554025,Run-of-the-river,Operational,11000000,2005
+204000,Jaun,Jaun,46.60850098886264,7.269343076531116,Run-of-the-river,Operational,2320000,1982
+203900,Lessoc,Lessoc,46.5060512928391,7.053266600897247,Run-of-the-river,Operational,20920000,1973
+202125,Geissbrunnen,Saxeten,46.628378632189424,7.829977048009745,Run-of-the-river,Operational,2000000,1999
+400250,Tierfehd Umwaelzwerk,Linthal Tierfehd,46.878354508895136,8.985151379915061,Pure pumped-storage,Operational,0,2010
+200100,Grimsel 2,Grimsel Chessituren,46.56807256087133,8.319325998243654,Pure pumped-storage,Operational,0,1981
+106300,Engeweiher,Schaffhausen,47.69348457125509,8.630435025523777,Pure pumped-storage,Operational,0,1909
+102300,Sils KHR,Sils Nisellas,46.70307512430482,9.467064794036297,Reservoir,Operational,598500000,1961
+103100,Tinizong,Tinizong,46.5827360221332,9.610435170281708,Reservoir,Operational,202340000,1954
+401780,Holenstein Wehrkraftwerk,Mitloedi Glarus Sued,47.03041531634008,9.07753830501128,Run-of-the-river,Operational,2200000,2016
+303400,Wolfenschiessen,Wolfenschiessen,46.90120306448219,8.396703854792342,Run-of-the-river,Operational,20300000,1945
+303550,Hackeren,Lungern,46.77981461735465,8.155691999129832,Run-of-the-river,Operational,3200000,2003
+303750,Obflue Sachseln,Sachseln Obflue,46.85571041260607,8.230898357176068,Run-of-the-river,Operational,1500000,2005
+303900,Wysserlen,Kerns,46.91022889267182,8.296482370760188,Run-of-the-river,Operational,3230000,1905
+304000,Eichi,Alpnach Eichibruecke,46.9419847734012,8.289121474489516,Run-of-the-river,Operational,14400000,1957
+304100,Rotzloch,Stansstad,46.96488368165112,8.331086142828513,Run-of-the-river,Operational,1500000,1872
+402200,Mels Stoffel,Mels Steigs,47.04368597376902,9.414543915784026,Run-of-the-river,Operational,14940000,1931
+401700,Schwanden SNE,Schwanden,46.995007435720346,9.082256102414014,Run-of-the-river,Operational,2300000,1908
+401750,Mitloedi Doppelpower,Mitloedi Schwanden,47.0111343585031,9.084473271011596,Run-of-the-river,Operational,18000000,2020
+401760,Seidendruckerei,Mitloedi Glarus Sued,47.010925127489706,9.084006474265149,Run-of-the-river,Operational,5700000,2016
+401775,Muehlefuhr Ennenda,Ennenda,47.02656295028669,9.08268359397563,Run-of-the-river,Operational,4800000,1920
+303250,Buoholzbach,Wolfenschiessen Flueglisloo,46.92709089744192,8.399134861932673,Run-of-the-river,Operational,8500000,2013
+401790,Walzmuehle 2,Ennenda Alpenbrueggli,47.04919579677265,9.06716074834691,Run-of-the-river,Operational,2380000,2011
+401800,Elggiskraft Netstal,Netstal,47.063666946580334,9.060516814537287,Run-of-the-river,Operational,4670000,1912
+402000,Linthkraft Netstal,Netstal,47.07375000760827,9.060690280390483,Run-of-the-river,Operational,6700000,1923
+402100,Tobel,Mels,47.03825615536891,9.392719295460338,Run-of-the-river,Operational,3900000,1906
+401600,Schwanden Gemeinde,Schwanden,46.99574423417599,9.086710200657306,Run-of-the-river,Operational,11500000,1899
+402300,Mels Halde,Mels,47.04454543884186,9.414272838060349,Run-of-the-river,Operational,2640000,1878
+402350,Weissenstein,Mels Plons,47.05031733834601,9.368014798904442,Run-of-the-river,Operational,2360000,2018
+402360,Chapfensee,Mels Plons,47.04813877345881,9.375558294612071,Run-of-the-river,Operational,800000,2019
+402550,Saegengueetli Bruggwiti,Flums,47.0886114658258,9.339963799341596,Run-of-the-river,Operational,42800000,2021
+402650,Saegengueetli Aeuli,Flums,47.088612773710864,9.339884803434504,Run-of-the-river,Operational,6770000,2021
+302200,Hinterthal Hueribach,Muotathal,46.97100564452731,8.782496172264974,Run-of-the-river,Operational,18400000,1960
+304800,Lorzentobel 2,Lorzentobel Nidfuren,47.16796312037714,8.55979221192047,Run-of-the-river,Operational,8000000,1898
+304900,Lorzentobel 1,Lorzentobel,47.18012603542764,8.555086258019417,Run-of-the-river,Operational,5800000,1891
+305000,Lorzentobel 3,Baar,47.19633644793159,8.537290986281361,Run-of-the-river,Operational,10000000,1854
+305100,Untermuehle Cham,Friesencham Cham,47.19630716075869,8.446081879777584,Run-of-the-river,Operational,2700000,1897
+305200,Hagendorn,Cham,47.20168764619578,8.437683202353766,Run-of-the-river,Operational,2590000,1893
+100100,Val Giuv,Rueras,46.67133694798945,8.750728958333543,Run-of-the-river,Operational,6100000,1979
+305350,Bruggmuehle,Bremgarten,47.349792365536786,8.339511281243702,Run-of-the-river,Operational,3510000,1998
+305400,Windisch,Windisch,47.481216736060816,8.230949582399054,Run-of-the-river,Operational,12200000,1830
+303000,Obermatt,Grafenort,46.8423482737645,8.374273450688817,Run-of-the-river,Operational,135100000,1905
+302100,Hinterthal Muota,Muotathal,46.97100564452731,8.782496172264974,Run-of-the-river,Operational,41200000,1960
+402675,Roellbach,Flums Ruefi,47.08236507111185,9.352005449746365,Run-of-the-river,Operational,2640000,1890
+302300,Wernisberg,Ibach,46.99621931623773,8.651243736175351,Run-of-the-river,Operational,75900000,1966
+302400,Ibach,Ibach,47.00714787171329,8.647150682437863,Run-of-the-river,Operational,1950000,1859
+302550,Mueliacher,Steinen,47.05372957441222,8.614240454853046,Run-of-the-river,Operational,6000000,2016
+302600,Sustli,Beckenried,46.963776940733226,8.48336304267215,Run-of-the-river,Operational,8800000,1957
+302650,Napf,Napf Beckenried,46.95543099098463,8.482123419706365,Run-of-the-river,Operational,1850000,2022
+302700,Stalden Kloster,Engelberg Stalden,46.80566757809442,8.445669407154416,Run-of-the-river,Operational,4700000,1941
+302900,Arni Engelberg,Engelberg,46.819353265306994,8.386441701206895,Run-of-the-river,Operational,6000000,1966
+400075,Sandbach Pumpzentrale,Hintersand Ausgleichsbecken,46.84090171268641,8.954101936428504,Run-of-the-river,Operational,0,2004
+303100,Obermatt Nebenzentrale,Grafenort,46.842938387753584,8.371412472557806,Run-of-the-river,Operational,5000000,1963
+303200,Dallenwil,Wolfenschiessen,46.91164771886816,8.393424276654414,Run-of-the-river,Operational,75500000,1962
+601750,Arvigo,Arvigo Monda,46.2999462201691,9.11407794528298,Run-of-the-river,Operational,4710000,2023
+601700,Lostallo,Lostallo Rura,46.32195815880665,9.209030277981777,Run-of-the-river,Operational,71700000,1958
+600750,Piumogna,Dalpe,46.471757702137914,8.776381756991515,Run-of-the-river,Operational,5100000,2000
+600800,Piottino,Lavorgo,46.438331454476526,8.839962846311641,Run-of-the-river,Operational,300000000,1932
+600900,Ticinetto,Chironico,46.41957478024206,8.850666505097104,Run-of-the-river,Operational,10500000,1907
+601000,Biaschina,Personico,46.36495170799968,8.928784855356023,Run-of-the-river,Operational,382000000,1966
+601100,Luzzone,Ghirone,46.562255481925966,8.959811217868497,Run-of-the-river,Operational,27450000,1963
+601125,Rasoira,Malvaglia,46.42544760913667,9.019313784605435,Run-of-the-river,Operational,9000000,2022
+601500,Spina Valbella,Mesocco Spina,46.43216866616766,9.205327508248317,Run-of-the-river,Operational,9900000,1963
+601550,Nan Ros,Mesocco Camou,46.4196357874734,9.23446672859288,Run-of-the-river,Operational,1600000,2010
+601600,Soazza,Soazza,46.34242440274511,9.212165840543358,Run-of-the-river,Operational,245100000,1961
+600700,Ceresa 1,Faido,46.48565495598723,8.788043688598764,Run-of-the-river,Operational,10900000,1950
+401400,Schwanden Sernf,Schwanden,46.995705427338955,9.086906258226769,Run-of-the-river,Operational,85000000,1931
+601800,Piani di Verdabbio,Piani di Verdabbio,46.28515615304211,9.174217866054656,Run-of-the-river,Operational,1300000,1957
+602000,Sassello,Roveredo,46.23920844904366,9.118549110696645,Run-of-the-river,Operational,89400000,1951
+602050,Madonna degli Angeli,Giubiasco,46.17635579955072,9.022319960008293,Run-of-the-river,Operational,1000000,2021
+602100,Morobbia,Giubiasco,46.16806410615312,9.016899017141435,Run-of-the-river,Operational,38200000,1903
+602300,Tenero Centrale di dotazione,Tenero,46.18165873015966,8.853308942408812,Run-of-the-river,Operational,15840000,1972
+602450,Peccia Corgello,Piano di Peccia,46.41548245982648,8.61214650641396,Run-of-the-river,Operational,2000000,1991
+602675,Broglio Tome,Broglio Lavizzara,46.38096253353197,8.666492899032509,Run-of-the-river,Operational,6700000,2016
+107750,Au Schoenenberg,Schoenenberg ,47.52359143221821,9.187003446433447,Run-of-the-river,Operational,6900000,2002
+509300,Taulan,Les Planches Taulan,46.433905977513376,6.918466271450333,Run-of-the-river,Operational,3300000,1887
+509325,Gilamont,Vevey,46.473693338276206,6.853683241150124,Run-of-the-river,Operational,2160000,2023
+400950,Legler Linth,Diesbach,46.9507881498279,9.02795350505582,Run-of-the-river,Operational,5300000,1945
+402710,Eggli Berschis,Berschis Walenstadt,47.10432753936759,9.36013008558032,Run-of-the-river,Operational,13500000,2019
+402750,Toebeli,Toebeli Walenstadt,47.12489619660954,9.32864993136386,Run-of-the-river,Operational,2800000,1895
+401100,Luchsingen,Luchsingen,46.96586559604542,9.03453725900838,Run-of-the-river,Operational,22500000,1940
+400300,Tierfehd Hintersand,Linthal Tierfehd,46.87611584244302,8.987028832164826,Run-of-the-river,Operational,82380000,1964
+400500,Faetschbach,Linthal,46.91551094460079,8.987901044351974,Run-of-the-river,Operational,74400000,1950
+400600,Linthkraft Stiftung,Linthal,46.92007462733043,8.996357718834773,Run-of-the-river,Operational,2270000,1900
+400700,Linthal Spinnerei,Linthal,46.92619401661115,8.999555597463889,Run-of-the-river,Operational,8140000,1877
+400800,Brummbach Linthal,Linthal Stachelberg,46.92764103511236,9.002303024264021,Run-of-the-river,Operational,15200000,1921
+400850,Brummbach Braunwald,Braunwald,46.93851875717044,8.98304751218482,Run-of-the-river,Operational,2500000,2014
+400910,Cotlan,Rueti Glarus Sued,46.93354976937513,9.011012367965904,Run-of-the-river,Operational,12500000,2017
+304770,Neuaegeri,Neuaegeri Menzingen,47.15272410949849,8.563508238934133,Run-of-the-river,Operational,1800000,2015
+401000,Haetzingen,Haetzingen,46.964566817298056,9.03992637037342,Run-of-the-river,Operational,6700000,1850
+502450,Blatten 1 Gisentella,Blatten,46.42280076822378,7.821784458582138,Run-of-the-river,Operational,3000000,1915
+401150,Leuggelbach,Leuggelbach,46.97726780876995,9.047193310835391,Run-of-the-river,Operational,6400000,1930
+401200,Haslen,Haslen,46.98387529641584,9.060341034044589,Run-of-the-river,Operational,5800000,1848
+401225,Schwanden Blumer,Schwanden,46.993739305111006,9.077825352754726,Run-of-the-river,Operational,4300000,1828
+401250,Empaechli,Elm,46.922343489244,9.15841938459285,Run-of-the-river,Operational,1200000,1995
+401300,Krauchbach,Matt,46.95734747776675,9.171866392677058,Run-of-the-river,Operational,3700000,1902
+401325,Engi Sernf,Engi Hinterdorf Glarus Sued,46.97425204090492,9.15942488155085,Run-of-the-river,Operational,2500000,2012
+401350,Engi Muehlebach,Engi Vorderdorf Glarus Sued,46.98496893891847,9.152142849107872,Run-of-the-river,Operational,17000000,2009
+401360,Muehlebach 2,Unter Engi,46.9852540813892,9.14327731616192,Run-of-the-river,Operational,2500000,2018
+404500,Baech,Baech,47.20028850107914,8.725416980200931,Run-of-the-river,Operational,1040000,1957
+403300,Goedis,Murg unter Goedis,47.10844893368309,9.214735794572569,Run-of-the-river,Operational,13400000,1909
+403400,Saege Murg,Murg,47.113194922728766,9.219097406412288,Run-of-the-river,Operational,11500000,1836
+403500,Muslen,Amden Muslen,47.13807615084739,9.135552578334524,Run-of-the-river,Operational,3700000,1908
+403600,Ruetiberg Obersee,Ruetiberg Naefels,47.09357228778341,9.037432631493598,Run-of-the-river,Operational,4700000,1961
+403700,Ruetiberg Braendbach,Ruetiberg Naefels,47.0936009165061,9.037314921552838,Run-of-the-river,Operational,3800000,1977
+403800,Risi,Naefels,47.094706535671435,9.056661178367078,Run-of-the-river,Operational,18700000,1925
+403900,Bleiche,Niederurnen,47.12364601668231,9.042126862944404,Run-of-the-river,Operational,6800000,1903
+500300,Rappental,Rappental,46.39455474858118,8.178169990995976,Run-of-the-river,Operational,3000000,1965
+404050,Uznaberg,Uznach,47.23116038046334,8.96429811028545,Run-of-the-river,Operational,1900000,2015
+404250,Spreitenbach Kistler,Galgenen Vorauen,47.18097682738154,8.857571053710812,Run-of-the-river,Operational,900000,1863
+404300,Pilgersteg,Rueti,47.26886768160511,8.872197898672733,Run-of-the-river,Operational,2000000,1920
+403150,Plaetz,Murgtal unter Plaetz,47.09244972037762,9.207881728432602,Run-of-the-river,Operational,23700000,1958
+404600,Schindellegi,Schindellegi,47.17358379021379,8.712914570834485,Run-of-the-river,Operational,4180000,1869
+404700,Sihl Hoefe,Wollerau,47.17733617873652,8.682395242898012,Run-of-the-river,Operational,9600000,1961
+404800,Waldhalde,Schoenenberg,47.17916575771768,8.628475344862487,Run-of-the-river,Operational,16000000,1895
+405000,Letten,Zuerich,47.38705617016403,8.532520966817874,Run-of-the-river,Operational,23290000,1877
+405100,Hoengg,Zuerich,47.40153192686449,8.486607425328122,Run-of-the-river,Operational,8440000,1898
+502375,Kalter Brunnen,Tscherggen,46.312406459244286,7.816022750595788,Run-of-the-river,Operational,2800000,2000
+502050,Taeschbach,Taesch,46.06720557325912,7.781117809398465,Run-of-the-river,Operational,8440000,1992
+502070,Jungbach,St.Niklaus,46.187586248051616,7.803761943676708,Run-of-the-river,Operational,14000000,2015
+502071,Siwibach,Eisten,46.17972255526244,7.911066915893971,Run-of-the-river,Operational,4600000,2014
+502090,Gappli Toerbel,Toerbel Moosalp,46.23474986893888,7.848671500760259,Run-of-the-river,Operational,1270000,2010
+405800,Stroppel,Untersiggenthal,47.50266964603925,8.239909981535398,Run-of-the-river,Operational,5100000,1864
+405700,Gebenstorf,Turgi,47.49807859193973,8.240477881779835,Run-of-the-river,Operational,6700000,1861
+405250,Wettingen Dotierzentrale,Wettingen,47.456377194259474,8.321250059965625,Run-of-the-river,Operational,11560000,2007
+405300,Wettingen,Wettingen,47.45706413471077,8.32081054437574,Run-of-the-river,Operational,128630000,1933
+405350,Aue Dotierzentrale,Baden,47.468518513236965,8.308359078482612,Run-of-the-river,Operational,3000000,2013
+405400,Aue,Baden,47.4703967640759,8.310963232839963,Run-of-the-river,Operational,27700000,1909
+405500,Kappelerhof,Baden,47.48455440612029,8.292831397328127,Run-of-the-river,Operational,35700000,1892
+405550,Schiffmuehle Dotierzentrale,Untersiggenthal,47.48720431399895,8.269825014531989,Run-of-the-river,Operational,1900000,2013
+405600,Schiffmuehle,"Untersiggenthal, Schiffmueli",47.48859783563859,8.26488391389633,Run-of-the-river,Operational,16000000,1896
+405650,Turgi,Turgi,47.4960773909215,8.253997964391441,Run-of-the-river,Operational,7200000,1902
+405200,Dietikon,Dietikon,47.41031158765823,8.408204400581702,Run-of-the-river,Operational,15830000,1933
+502200,Ackersand 1,Stalden Ackersand,46.24002290368935,7.874744088998616,Run-of-the-river,Operational,97400000,1909
+409975,Rufi,Haetzingen,46.958669353524634,9.0318529752658,Run-of-the-river,Operational,4800000,2016
+500125,Gletsch Oberwald,Oberwald St.Niklaus,46.54389636329971,8.361749974451293,Run-of-the-river,Operational,42000000,2018
+500135,Oberwald Gere,Oberwald,46.53225702033254,8.358201512496745,Run-of-the-river,Operational,22000000,2020
+500150,Ulrichen,Ulrichen zum Loch,46.50312643283179,8.318531129361935,Run-of-the-river,Operational,9700000,2014
+500200,Merezenbach,Muenster Moos ,46.48571538204426,8.277353092870209,Run-of-the-river,Operational,9300000,1959
+500225,Niderbach,Wiler Muenster Geschinen,46.50279618784971,8.291036379189412,Run-of-the-river,Operational,3080000,2016
+500250,Wannebode,Reckingen,46.46531729124753,8.253160680197146,Run-of-the-river,Operational,9100000,1990
+500275,Walibach,Grafschaft,46.452348740809335,8.215376063609746,Run-of-the-river,Operational,12400000,2013
+404000,Ziegelbruecke,Ziegelbruecke,47.133187966377385,9.062886840525264,Run-of-the-river,Operational,2170000,1837
+402900,Bueeli,Oberterzen,47.10048573524468,9.25960033323308,Run-of-the-river,Operational,6440000,1927
+501850,Mutt,Zermatt,46.01146431344512,7.7385526453001185,Run-of-the-river,Operational,31200000,2002
+501100,Massaboden,Bitsch,46.332518512363336,8.011898353431224,Run-of-the-river,Operational,41650000,1899
+402800,Talbach,Mols,47.11045166616273,9.270548162621669,Run-of-the-river,Operational,5400000,1954
+501360,Gantergrund Nessel Mittubaech,Ried Brig,46.289325458921944,8.024965049198011,Run-of-the-river,Operational,2230000,2013
+501400,Silliboden,Brig Glis,46.304427241984214,8.004177816098974,Run-of-the-river,Operational,36000000,1942
+501410,Badhalte,Brigerbad,46.30490374425174,7.939216860570768,Run-of-the-river,Operational,6900000,2015
+501425,Chraejubiel Gantertal,Ried Brig,46.30642600802048,8.018087841037257,Run-of-the-river,Operational,1020000,2016
+501450,Gaersterna ,Ried Brig,46.31688443827437,8.034428134675267,Run-of-the-river,Operational,2100000,1995
+501700,Saas Fee,Saas Fee Wichulti,46.11628163715411,7.936906154857056,Run-of-the-river,Operational,200000,1960
+501750,Felsreservoir Saas Grund,Saas Grund,46.13143396118078,7.940175620491998,Run-of-the-river,Operational,1790000,2023
+501825,Mossjesee,Mossjesee Zermatt,46.01009071119243,7.77882418566456,Run-of-the-river,Operational,1100000,2015
+501000,Moerel Rhonewerk,Moerel,46.35218114577181,8.041830368484549,Run-of-the-river,Operational,272800000,1943
+304750,Innere Spinnerei,Unteraegeri,47.14141498225529,8.57190628961874,Run-of-the-river,Operational,2290000,1908
+304175,Waldemme,Fluehli Hinterlamm,46.91088503274776,8.014882553017667,Run-of-the-river,Operational,6500000,2023
+304200,Wolhusen Geistlich,Wolhusen,47.05580800412803,8.076418658198028,Run-of-the-river,Operational,1160000,1906
+304225,Ettisbuehl,Malters,47.038286021174606,8.165592696276155,Run-of-the-river,Operational,4500000,2011
+304250,Stollen,Kriens Obernau,47.033840776519234,8.23756719088689,Run-of-the-river,Operational,3000000,1999
+304300,Thorenberg,Littau,47.052576950079285,8.248046524267355,Run-of-the-river,Operational,4800000,1886
+304500,Rathausen,Emmen,47.08147927043285,8.314300808731664,Run-of-the-river,Operational,15900000,1896
+304600,Perlen 1 Buchrain,Perlen Buchrain,47.10737468436731,8.358400206506284,Run-of-the-river,Operational,8000000,1873
+304700,Perlen 2 Root,Perlen Root,47.11117944330966,8.368505879305154,Run-of-the-river,Operational,7800000,1875
+304150,Muehlenplatz,Luzern,47.05204550574819,8.302474960568372,Run-of-the-river,Operational,3000000,1998
+502420,Tatz,Niedergesteln,46.32806055745278,7.787433141302715,Run-of-the-river,Operational,1480000,2008
+502300,Ackersand 2,Stalden Ackersand,46.240231695782334,7.874253101922626,Run-of-the-river,Operational,150200000,1959
+502310,Chrizji,Visperterminen,46.26763413476811,7.896704843205285,Run-of-the-river,Operational,12600000,2018
+502315,Stundhues,Vispenterminen,46.26713146905363,7.88057754413049,Run-of-the-river,Operational,10400000,2018
+502350,Baltschieder,Baltschieder,46.30752979493611,7.871676165717796,Run-of-the-river,Operational,1380000,1994
+502000,Wiesti,Zermatt,46.02437974809724,7.752569747614048,Run-of-the-river,Operational,12100000,1949
+502390,Breite Staeg,Unterbaech,46.26591805563646,7.781587863247573,Run-of-the-river,Operational,5060000,2010
+502395,Bachtoly,Eischoll,46.29264299059637,7.779030865149749,Run-of-the-river,Operational,1900000,2014
+502400,Unterbaech,Unterbaech,46.28574958163803,7.7974129562906205,Run-of-the-river,Operational,5000000,1966
+502410,Turtig,Raron,46.30123332606417,7.793880762878909,Run-of-the-river,Operational,6890000,2007
+502415,Chriz Eischoll,Niedergesteln Turtig,46.301782610783555,7.790821233202648,Run-of-the-river,Operational,3500000,2009
+509750,Chancy Pougny Centrale de dotation,Challex,46.15931691273996,5.974197694518468,Run-of-the-river,Operational,2800000,2013
+502430,Niedergesteln,Niedergesteln,46.31421101880398,7.786176053708527,Run-of-the-river,Operational,2520000,2008
+502440,Fafleralp,Blatten,46.42960829083712,7.845718676094419,Run-of-the-river,Operational,3900000,2012
+502445,Blatten 2 Gisentella,Blatten,46.4228097198856,7.821797529971574,Run-of-the-river,Operational,6800000,2022
+501312,Zer Niwu Schiir Mund,Mund in de Faeldu Naters,46.31412173605391,7.945896688277381,Run-of-the-river,Operational,3860000,2015
+500400,Mubisa,Neubrigg,46.39618195837658,8.134244408719379,Run-of-the-river,Operational,90000000,1965
+500500,Fieschertal,Fieschertal,46.42609616233339,8.141132445143265,Run-of-the-river,Operational,142000000,1975
+500550,Wysswasser,Fiesch,46.396695725183875,8.134081957603255,Run-of-the-river,Operational,8200000,2012
+500600,Ernen,Niederernen,46.39116923825597,8.130149891142507,Run-of-the-river,Operational,182700000,1954
+500700,Saflisch,Heiligkreuz Laengtal,46.34285749895692,8.173569866168757,Run-of-the-river,Operational,6300000,1969
+500800,Heiligkreuz,Heiligkreuz,46.34761485599165,8.175193067812788,Run-of-the-river,Operational,56400000,1971
+505800,Hospitalet,LHospitalet,45.90056167102447,7.193402977381927,Run-of-the-river,Operational,4100000,1963
+508800,Pont de la Tine,Ormont Dessous,46.3481460557488,7.044517483008999,Run-of-the-river,Operational,34900000,1913
+508810,Petit Pont de la Tine,Ormont Dessous,46.34741637635504,7.044224017423279,Run-of-the-river,Operational,2140000,2013
+508850,La Douve,La Douve Aigle,46.32779994504656,7.015318143196086,Run-of-the-river,Operational,2100000,1989
+508900,Les Farettes,Fontanney Aigle,46.317251375088915,6.986058830080674,Run-of-the-river,Operational,86000000,1906
+508950,Fontanney,Les Farettes Aigle,46.317063120666006,6.983983118126769,Run-of-the-river,Operational,800000,1997
+509010,Eaux du torrent du Fossau,Vouvry,46.33612527461243,6.881545561820738,Run-of-the-river,Operational,9700000,2018
+509025,Croseau,Saint Gingolph Vignolles,46.38772296573513,6.805809287632452,Run-of-the-river,Operational,2200000,2009
+509050,Les Evouettes,Les Evouettes Port Valais,46.36054758549524,6.868625769490013,Run-of-the-river,Operational,1200000,2019
+506400,Martigny Bourg,Martigny Bourg,46.08799686896818,7.059472211716303,Run-of-the-river,Operational,90000000,1908
+505780,Cries Volleges,Cries Val de Bagnes,46.09350651115182,7.177856944118255,Run-of-the-river,Operational,3500000,2009
+508680,Vionnaz Avancon,Vionnaz,46.31714140704565,6.895788343532173,Run-of-the-river,Operational,6770000,2019
+505850,La Delise,Bourg St Pierre,45.94474540255881,7.218580419896806,Run-of-the-river,Operational,4200000,2016
+506000,Niollet 1,Le Niollet Champex,46.02193641534196,7.121383890149763,Run-of-the-river,Operational,1280000,1947
+506050,Niollet 2,Orsieres,46.02102136614199,7.142023444374105,Run-of-the-river,Operational,6000000,1996
+506075,Turbinage Cornet,Combe de lA Liddes,45.98661612212478,7.167916315567885,Run-of-the-river,Operational,1130000,2023
+506100,Orsieres,Orsieres,46.02109408006426,7.1423071240907365,Run-of-the-river,Operational,106500000,1931
+506200,Tsi Centrale de pompage,Pont de la Tsi Liddes,45.995085956632025,7.173811137497184,Run-of-the-river,Operational,0,1943
+506300,Sembrancher,Sembrancher les Moulins,46.07555431401683,7.160351571388819,Run-of-the-river,Operational,56560000,1929
+305300,Bremgarten Zufikon,Bremgarten,47.34365492027107,8.345627498920729,Run-of-the-river,Operational,106000000,1975
+506500,Pont Neuf,Martigny Combe,46.07318535641388,7.0554264933724635,Run-of-the-river,Operational,5300000,1981
+506550,La Moille,Finhaut,46.080431645109144,6.973291023573533,Run-of-the-river,Operational,1200000,2019
+508675,Chable 2,Vionnaz Beffeux,46.30786207511758,6.896699018216775,Run-of-the-river,Operational,3100000,2014
+502900,Dala,Dalaloch Leuk Stadt,46.31874799009841,7.623758155822242,Run-of-the-river,Operational,50700000,1909
+502910,Varen Ost,Varen,46.31892870406398,7.623265403737127,Run-of-the-river,Operational,1700000,2020
+505775,Pas du Lein,Volleges,46.11220928875863,7.163190435721255,Run-of-the-river,Operational,2230000,1998
+503460,Vaye Planaz,Grone,46.25211773738687,7.475497638619057,Run-of-the-river,Operational,2400000,2019
+503600,Chamarin,Chamarin Ayent,46.314786622682696,7.43168501008874,Run-of-the-river,Operational,1400000,1957
+503625,Crans Montana,Crans Icogne,46.30547507654568,7.45707530904756,Run-of-the-river,Operational,2320000,2019
+503650,Icogne,Icogne,46.30588122840381,7.438513852077176,Run-of-the-river,Operational,5300000,2012
+503800,Beulet,St.Leonard,46.2682330569996,7.421003542165238,Run-of-the-river,Operational,2000000,1907
+503900,Sauterot Heremence LYSA,Heremence Sauterot,46.169799888876334,7.406237875612992,Run-of-the-river,Operational,20570000,1977
+503950,Sauterot Heremence FMdB,Heremence,46.17062794041123,7.407829960468151,Run-of-the-river,Operational,2100000,2012
+506600,Trient,Le Chatelard,46.058337733474744,6.960299862440077,Run-of-the-river,Operational,1940000,1929
+508200,Sublin 2,Bex,46.26510023081108,7.040192057132963,Run-of-the-river,Operational,9800000,1911
+508300,Bevieux,Le Bevieux Bex,46.26027669498904,7.029631468981259,Run-of-the-river,Operational,15700000,1943
+508325,Avancon Palier inferieur,Le Glarey Bex,46.252650087428776,7.0227383192952715,Run-of-the-river,Operational,7380000,2024
+508350,La Rippaz,Ollon Bruet,46.29027339395831,6.9816772531048805,Run-of-the-river,Operational,2900000,2019
+508400,Champery Etrivouez,Etrivouez Grand Paradis,46.16176322136141,6.859187141837183,Run-of-the-river,Operational,2260000,1901
+508450,Torrent de Soi,La Frassenaye Val dJlliez,46.18586780495475,6.890714077276989,Run-of-the-river,Operational,2100000,2005
+508500,Monthey Vieze,Monthey,46.249966444353646,6.944023212147625,Run-of-the-river,Operational,56100000,1910
+508600,Monthey Tine,Monthey,46.249966444353646,6.944023212147625,Run-of-the-river,Operational,39600000,1963
+508650,Monthey Commune,Monthey,46.2495995074391,6.944454465180053,Run-of-the-river,Operational,1200000,1992
+508100,Sublin 1,Bex,46.26510023081108,7.040192057132963,Run-of-the-river,Operational,29300000,1898
+107100,Muehlau,Bazenheid,47.410782913134305,9.078112880474828,Run-of-the-river,Operational,5600000,1865
+108950,Albbruck Wehrkraftwerk,Leibstadt,47.59772188374764,8.171655400348444,Run-of-the-river,Operational,122000000,2009
+109000,Albbruck,Albbruck,47.585818121231206,8.132938955197437,Run-of-the-river,Operational,574000000,1933
+109100,Laufenburg,Laufenburg,47.55589126051216,8.04884454284634,Run-of-the-river,Operational,630000000,1914
+107425,Rossfall,Urnaesch,47.28686018469344,9.277793279314276,Run-of-the-river,Operational,2000000,1903
+106650,Herrentoebeli,Krummenau,47.244776215469834,9.177916267878055,Run-of-the-river,Operational,3590000,1945
+106700,Trempel,Ebnat Kappel,47.24948886091954,9.16366783545848,Run-of-the-river,Operational,8000000,1925
+106750,Im Roos,Ebnat Kappel,47.25854077556768,9.129601494690462,Run-of-the-river,Operational,3870000,1903
+106800,Stadtbruecke,Lichtensteig,47.32324218709323,9.084948071491576,Run-of-the-river,Operational,2500000,1820
+106900,Dietfurt,Buetschwil,47.34444402967068,9.080705454903043,Run-of-the-river,Operational,5000000,1861
+107000,Soor,Buetschwil,47.3564414743627,9.078427267007145,Run-of-the-river,Operational,5200000,1917
+108800,Reckingen,Reckingen,47.57100764712865,8.338080091618307,Run-of-the-river,Operational,263000000,1941
+107200,Niederglatt,Glattmueli Niederglatt,47.43140061593831,9.175529617899102,Run-of-the-river,Operational,650000,1893
+107300,Papieri Bischofszell,Bischofszell,47.49302843743208,9.234220674317008,Run-of-the-river,Operational,5200000,1864
+109200,Saeckingen,Bad Saeckingen,47.5578679065857,7.95679082900408,Run-of-the-river,Operational,480000000,1966
+107450,Zuerchersmuehle,Urnaesch,47.331800719505424,9.29178287728694,Run-of-the-river,Operational,1790000,1907
+107500,Kubel,St.Gallen,47.40185113815962,9.323386264243348,Run-of-the-river,Operational,30830000,1900
+107600,Sittertal,St.Gallen Sittertal,47.41001102105921,9.323396803357047,Run-of-the-river,Operational,2500000,1945
+107625,Grafenau,St.Gallen Grafenau,47.417298970140585,9.334908345554176,Run-of-the-river,Operational,1500000,2018
+107650,Burentobel,St.Gallen,47.419125868925974,9.341442114989835,Run-of-the-river,Operational,1300000,2008
+107700,Erlenholz,Wittenbach,47.45722691281388,9.368048481831838,Run-of-the-river,Operational,3000000,1895
+107740,Thurfeld,Schoenenberg,47.51926520097578,9.207086451051833,Run-of-the-river,Operational,7100000,2011
+108200,Muehle Weinfelden,Weinfelden,47.56071934930797,9.09882347235188,Run-of-the-river,Operational,2500000,1948
+507250,Vernayaz STESV,Vernayaz,46.134373187391034,7.034719092324816,Run-of-the-river,Operational,2400000,2013
+507400,Vernayaz Pissevache,Vernayaz,46.14406138673705,7.027231481715918,Run-of-the-river,Operational,5200000,1898
+507800,Aboyeu,Collonges,46.182479423306226,7.033972901251096,Run-of-the-river,Operational,10300000,1981
+507850,La Rasse,Evionnaz La Rasse,46.181931816071256,7.009966249592097,Run-of-the-river,Operational,1800000,1998
+507900,Lavey,Lavey,46.21497627375833,7.013178310374175,Run-of-the-river,Operational,400750000,1950
+508000,La Peuffeyre,La Peuffeyre,46.26598384741638,7.061717039888167,Run-of-the-river,Operational,71200000,1927
+108450,Pfungen,Neftenbach,47.52148989526864,8.640918960213993,Run-of-the-river,Operational,1000000,1994
+107950,Buerglen Kanal,Buerglen,47.54287627329201,9.162568058666142,Run-of-the-river,Operational,6800000,2016
+108000,Thur 1,Buerglen,47.55027632539299,9.14274411126918,Run-of-the-river,Operational,4750000,1947
+108100,Model Weinfelden,Weinfelden,47.56085155585349,9.102150106456849,Run-of-the-river,Operational,2630000,1878
+503450,Loye La Vierge,Grone,46.24444032239663,7.486811424161136,Run-of-the-river,Operational,1700000,2019
+108250,Widen Weinfelden,Weinfelden untere Widen,47.564714146347534,9.07728419294565,Run-of-the-river,Operational,4800000,1989
+108270,Murkart,Matzingen,47.537488241440904,8.914381995290364,Run-of-the-river,Operational,1600000,1960
+108281,Schlossmuehle,Frauenfeld,47.553887786379995,8.897962470149338,Run-of-the-river,Operational,1400000,2012
+108300,Kollbrunn,Kollbrunn Zell,47.45928379620909,8.768831331158694,Run-of-the-river,Operational,1500000,1832
+108400,Sennhof,Sennhof Wintherthur,47.46617553191978,8.756136354278985,Run-of-the-river,Operational,1400000,1860
+107900,Buerglen Saege,Buerglen,47.547213798785,9.15215915385454,Run-of-the-river,Operational,2900000,1956
+108460,Hard Wuelflingen,Winterthur Wuelflingen,47.51790608153403,8.673767058767414,Run-of-the-river,Operational,2550000,2015
+108500,Freienstein,Freienstein,47.52869285443593,8.587030390925667,Run-of-the-river,Operational,2450000,1832
+108600,Truempler,Oberuster,47.34564075071557,8.739922885252712,Run-of-the-river,Operational,1100000,1816
+108700,Eglisau,Zweidlen,47.57491663306088,8.473321559126767,Run-of-the-river,Operational,318000000,1920
+801140,Ovella Dotierzentrale,Nauders,46.90504133722503,10.477564297173492,Run-of-the-river,Operational,7840000,2021
+800450,Sot Ruinas Susasca,Susch,46.75515341633471,10.083824663151768,Run-of-the-river,Operational,26000000,2010
+800460,Lavinuoz,Lavin,46.76890653893411,10.114313787178435,Run-of-the-river,Operational,10800000,2014
+800475,Guarda ARA ,Giarsun Scuol,46.76848283703788,10.14298026216522,Run-of-the-river,Operational,2000000,1998
+800480,Tasnan,Ardez,46.777537500778806,10.225675128909806,Run-of-the-river,Operational,19300000,2014
+800490,Ischla Tarasp,Tarasp Scuol,46.78965799662086,10.290347645260605,Run-of-the-river,Operational,4800000,2010
+800250,Roseg Samedan,Roseg Samedan,46.51174368971238,9.878158640172662,Run-of-the-river,Operational,1900000,1933
+800550,Chasura Tschlin,Strada Tschlin,46.8703157511575,10.43614463068361,Run-of-the-river,Operational,980000,1994
+800575,Alp Trida Laret,Samnaun Compatch,46.95844492791555,10.39975633500914,Run-of-the-river,Operational,1750000,2017
+800600,Spissermuehle,Samnaun Compatsch,46.96033323958059,10.421685881720062,Run-of-the-river,Operational,4700000,1970
+800700,Punt dal Gall Dotierzentrale,Zernez,46.62344231344216,10.193673308355708,Run-of-the-river,Operational,3700000,1969
+800900,Ova Spin Dotierzentrale,Zernez,46.67833716699331,10.144217210036953,Run-of-the-river,Operational,1500000,1969
+800425,Crastatscha Suot,Crastatscha Zernez,46.72230586326904,10.076245354212688,Run-of-the-river,Operational,7000000,2023
+801150,Krafthaus Prutz ,Prutz,47.06198812176729,10.662310485649638,Run-of-the-river,Operational,406460000,2022
+900100,Muranzina,Sta.Maria,46.596549199164464,10.427804041920956,Run-of-the-river,Operational,11060000,1958
+900200,Chasseras,Muestair Chasseras,46.61401430161192,10.441442149447528,Run-of-the-river,Operational,7800000,1991
+603600,Tannuwald,Gondo Tannuwald,46.14994148292462,8.107936170542127,Run-of-the-river,Operational,22500000,1981
+602975,Cerentino,Cerentino Collinasca,46.30657762615422,8.551612130765703,Run-of-the-river,Operational,10600000,2004
+603000,Giumaglio,Someo Giumaglio,46.282413218131126,8.669718320589379,Run-of-the-river,Operational,23000000,1967
+502550,Borterbach,Oberems,46.24803218282941,7.709382061076832,Run-of-the-river,Operational,2500000,2009
+603100,Ponte Brolla,Tegna Ponte Brolla,46.18559058690719,8.75120838119517,Run-of-the-river,Operational,13400000,1904
+603200,Stampa,Sonvico,46.047993126160975,8.974665051095206,Run-of-the-river,Operational,16760000,1926
+603250,Sigirino Monteceneri,Sigirino,46.07743400973541,8.912533177097554,Run-of-the-river,Operational,2800000,2015
+509900,Le Chatelot,Les Planchettes,47.12110441997951,6.772652214587356,Run-of-the-river,Operational,90000000,1953
+509350,Rivaz Le Forestay,Rivaz Puidoux,46.474947640828226,6.777496458301694,Run-of-the-river,Operational,2400000,2014
+509400,Plan Dessous,Aubonne,46.49920945502855,6.385808144541695,Run-of-the-river,Operational,27500000,1896
+509425,La Petite Vaux,Lavigny,46.48886043070484,6.405026268207751,Run-of-the-river,Operational,10700000,2008
+509450,Seujet,Geneve,46.20422052419962,6.1354812883471155,Run-of-the-river,Operational,20000000,1994
+509500,Vessy,Veyrier Iles de Vessy,46.17905722495384,6.170276304127276,Run-of-the-river,Operational,1550000,1867
+509600,Verbois,Russin,46.19271942030686,6.028255222850637,Run-of-the-river,Operational,466000000,1943
+509700,Chancy Pougny,Avully Chancy,46.16042643360838,5.976498443393429,Run-of-the-river,Operational,245000000,1925
+602950,Campo Vallemaggia,Campo Vallemaggia,46.28515419820866,8.508987350003855,Run-of-the-river,Operational,8800000,2002
+509800,La Ranconniere,Les Brenets la Ranconniere,47.052963475858185,6.7159446145845365,Run-of-the-river,Operational,1300000,1890
+509850,Le Chatelot Centrale de dotation,Les Planchettes,47.101875900104496,6.744384062264918,Run-of-the-river,Operational,6350000,2005
+603050,Borgnone,Palagnedra,46.160860835754,8.628390898297212,Run-of-the-river,Operational,15500000,2018
+510000,Refrain,Echelles de la Mort,47.1876943031537,6.873116836417989,Run-of-the-river,Operational,60000000,1909
+510100,La Goule,Le Noirmont,47.22870066833663,6.928537820348941,Run-of-the-river,Operational,22720000,1894
+600025,Ossasco,Bedretto,46.51218845612284,8.538257870279878,Run-of-the-river,Operational,4700000,2012
+600300,Calcaccia,Airolo,46.519489733326395,8.634848604290976,Run-of-the-river,Operational,13700000,1922
+600500,Stalvedro AET,Piotta,46.51741160672626,8.677666422424778,Run-of-the-river,Operational,55000000,1968
+600650,Ri di Foch 2 Leventina,Prato Leventina,46.480101147558095,8.747531708496828,Run-of-the-river,Operational,2000000,2008
+800500,Clemgia,Scuol,46.78843175874675,10.297267760296704,Run-of-the-river,Operational,7000000,1903
+800300,Morteratsch,Pontresina Morteratsch,46.45265391535265,9.941597604841665,Run-of-the-river,Operational,7000000,1890
+800350,Champagna 1,Samedan,46.541921540653675,9.893579749164845,Run-of-the-river,Operational,1370000,1992
+800400,Madulain,Madulain,46.58502113541449,9.936225180172556,Run-of-the-river,Operational,6400000,1903
+505550,Les Garettes,Fully les Garettes,46.15951301712949,7.1051623734213365,Run-of-the-river,Operational,4100000,2017
+504350,Les Rochers,Saviese,46.26328047465876,7.352536788547542,Run-of-the-river,Operational,1800000,2001
+504375,Reservoir de Peteille,Vetroz,46.226786265096415,7.273207326097342,Run-of-the-river,Operational,4100000,2015
+504400,Ardon,Ardon,46.21672143013034,7.256572952584737,Run-of-the-river,Operational,162400000,1960
+505110,Riddes 2eme Palier Iserables,Riddes,46.16890549157513,7.228365565505641,Run-of-the-river,Operational,3500000,2016
+603300,Valmara,Maroggia,45.939445892034506,8.977679168578051,Run-of-the-river,Operational,5650000,1890
+504000,Bramois Groupes 1 4,Bramois,46.22550035372751,7.405594586817559,Run-of-the-river,Operational,96400000,1915
+505175,Riddes Eau potable,Riddes,46.16888762165895,7.228430372458865,Run-of-the-river,Operational,1920000,1942
+505200,Chanrion,Mauvoisin,45.9997100207956,7.351214154834044,Run-of-the-river,Operational,80500000,1964
+505450,Les Afforets,Leytron,46.19115752832669,7.199795960834383,Run-of-the-river,Operational,2300000,2013
+505525,Verdan,Fully,46.14268945280941,7.116925793926822,Run-of-the-river,Operational,8200000,2017
+505125,Palier Iserables,Iserables,46.16093591978155,7.248863517354511,Run-of-the-river,Operational,2200000,2005
+505725,La Montoz,Champsec,46.061053230484546,7.240761605236726,Run-of-the-river,Operational,4800000,2023
+505750,STEP Vallee Bagnes,Le Chable,46.082767681851806,7.203116329899936,Run-of-the-river,Operational,900000,1993
+505760,Eaux de Verbier,Le Chable Profray,46.083124234049855,7.201563521728417,Run-of-the-river,Operational,4000000,2017
+503100,Lona,Grimentz Val de Moiry,46.15519994792113,7.545824493963121,Run-of-the-river,Operational,2000000,1961
+502475,Wiler Milibach,Wiler Loetschen,46.406946617530046,7.789499677780604,Run-of-the-river,Operational,3100000,2010
+502477,Wiler Kippel,Kippel,46.396748724649065,7.770450968833028,Run-of-the-river,Operational,13900000,2021
+502480,Dornbach Ferden,Ferden,46.39120979452685,7.757026503702506,Run-of-the-river,Operational,2200000,2013
+502485,Breithorn Fafleralp,Blatten,46.4379146814081,7.8620458370205775,Run-of-the-river,Operational,5370000,2019
+502500,Loetschen,Steg Hohtenn,46.319729038596954,7.744274383723756,Run-of-the-river,Operational,339300000,1976
+700900,Loebbia Forno,Casaccia,46.37491470784808,9.65900283660457,Run-of-the-river,Operational,39470000,1960
+603400,Gabi,Gabi Simplon,46.18821202732495,8.070066467478156,Run-of-the-river,Operational,44000000,1957
+603500,Gondo,Gondo San Marco,46.19600970918836,8.15060370658665,Run-of-the-river,Operational,226800000,1952
+509200,Sonzier,Montreux Sonzier,46.44032362121016,6.925171126400289,Run-of-the-river,Operational,7100000,1901
+700450,Pedecosta Acqui Marsci,San Carlo Poschiavo,46.35764592785419,10.075714710963686,Run-of-the-river,Operational,2550000,2010
+700700,Lizun,Casaccia,46.380640619091,9.657962768715068,Run-of-the-river,Operational,18180000,1961
+700850,Plancanin,Plancanin,46.36389714714082,9.712655715811614,Run-of-the-river,Operational,550000,1991
+504340,Arbaz 2,Saviese,46.246313461940325,7.363195995605382,Run-of-the-river,Operational,2450000,2015
+701350,Mulin Promontogno,Promontogno,46.33929044714616,9.556875686883927,Run-of-the-river,Operational,1850000,2017
+800150,Pradella Dotierzentrale,Scuol,46.80512098994012,10.329065694170469,Run-of-the-river,Operational,2600000,2014
+504335,Arbaz 1,Arbaz,46.26828128284062,7.378925094418846,Run-of-the-river,Operational,2650000,2010
+800200,Islas,Celerina,46.50562008602332,9.857288510331266,Run-of-the-river,Operational,16000000,1932
+504325,La Zour,Saviese,46.27449828362742,7.352895035370995,Run-of-the-river,Operational,1700000,2004
+504100,Bramois Groupe 7,Bramois,46.22577033787583,7.405983248870207,Run-of-the-river,Operational,1100000,1953
+505150,Les Pontets,La Tzoumaz Riddes,46.12972578156921,7.251560360851559,Run-of-the-river,Operational,1200000,2014
+203725,Guetscheli,Ober Gstaad,46.470917455553405,7.291648559227815,Run-of-the-river,Under construction,7300000,2026
+600410,Ritom 2,Piotta,46.51750865203586,8.677017016292945,Mixed pumped-storage,Under construction,144000000,2026
+701300,Bondo,Bondo,46.33362478147702,9.55089950595071,Run-of-the-river,Under construction,17600000,1962
+202110,Sandweidli Sousbach,Lauterbrunnen,46.61348046805275,7.900101144304052,Run-of-the-river,Under construction,30500000,2025
+201600,Schattenhalb 2,Schattenhalb,46.715135852326014,8.183607331655917,Run-of-the-river,Under transformation,3000000,1927
+108900,Wunderklingen,Hallau,47.69780641902304,8.407377382553914,Run-of-the-river,Under transformation,2800000,1895
+304400,Emmenweid,Emmenbruecke,47.07103058802523,8.26642864021763,Run-of-the-river,Under transformation,5400000,1931
+500900,Moerel Aletsch,Moerel,46.353650852208816,8.042886029555106,Run-of-the-river,Under transformation,110950000,1951
+301700,Isenthal Bolzbach,Seedorf,46.89920805366451,8.593406611807183,Run-of-the-river,Under transformation,45000000,1955
+800100,Silvaplana,Silvaplana,46.45958144858086,9.793296204849687,Run-of-the-river,Under transformation,4800000,1891
+503350,Vissoie groupe auxiliaire,Ayer Vissoie,46.20977634335172,7.585878177106792,Run-of-the-river,Under transformation,3100000,1958
+110475,Neuewelt,Muenchenstein,47.52578235638421,7.621729583572027,Run-of-the-river,Under transformation,3560000,1998
+601900,Grono,Grono Oltra,46.24196615003476,9.153608810482991,Run-of-the-river,Out of Operation / Reduced Operation,93960000,1965
+505700,Champsec,Champsec,46.057125847823045,7.248063362218313,Run-of-the-river,Out of Operation / Reduced Operation,10600000,1930
+402400,Plons,Mels Plons,47.05388456396164,9.400148202565594,Run-of-the-river,Out of Operation / Reduced Operation,0,1948
+503000,Chippis Rhone,Chippis,46.28191020646722,7.547681014764976,Run-of-the-river,Out of Operation / Reduced Operation,231560000,1911
+505900,Pallazuit,Liddes,45.9810889831034,7.189491910606546,Reservoir,Out of Operation / Reduced Operation,107000000,1958
